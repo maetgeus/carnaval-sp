@@ -746,6 +746,14 @@
       site: 'https://manchaverde.com.br',
       wiki: 'Mancha_Verde',
       ordemDestaque: ['bateria', 'harmonia', 'enredo', 'evolucao', 'alegoria', 'fantasia', 'samba-enredo', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Pedroca, Aquiles da Vila, Gui Cruz, Fabiano Sorriso, Lucas Donato, Marcos Vinícius, Fábio Gonçalves, Cabide e Chico Maia.',
+          letra: `Vem voar e voltar a sorrir\nCelebrar o prazer de brincar\nRoda Ciranda, Cirandeiro ó\nEssa é a lição de um Brasil melhor!\n\nO tempo lembrou de sonhar\nDeixa a magia reinar\nVem ser criança na imaginação\nA sua infância, na palma da mão!\n\nE lá no quintal\nVovô me contou\nO bem vence o mal\nEm versos de amor\nCenário de inspiração\nLembranças de um sonhador!\n\nE se o medo tentar me destruir?\nVale a pena lutar e resistir\nQuem sabe um livro nos braços do povo?\nÉ um caminho para um mundo novo\nTantos personagens pra viver e admirar\nPáginas do livro da vida\nBasta ler e acreditar\n\nMancha...\nComo é lindo ser criança\nSou Rocha da educação\nRuth coroada nesse chão\nVerde...\nSempre foi a cor da esperança\nA Norma da superação\nHerança do meu pavilhão!`,
+          fontesQuesito: [{ nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' }],
+        },
+      },
     },
     {
       slug: 'rosas-de-ouro',
@@ -764,6 +772,17 @@
       site: 'https://sociedaderosasdeouro.com.br',
       wiki: 'Sociedade_Rosas_de_Ouro',
       ordemDestaque: ['samba-enredo', 'harmonia', 'bateria', 'enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Reedição de 2005. Compositores: Osmar Costa, Emerson de Paula e Dema de Deus.',
+          letra: `Conta a lenda...\nDe uma prova de amor, uma transformação\nAfrodite chorou, derramou seu encanto\nUma rosa nasceu, o mar se perfumou\nUm mundo pleno de vida, maravilhoso jardim\nSonho enfeitado, com flores e rubis\nPro rei se deslumbrar, do reino de Sabá\nA rainha mandou levar\nGente jovem pra agradar\nMil belezas de encantar\nCidade eterna... ôôô\nOrnada com rosas\nFestas e banquetes\nLoucuras no ar\n\nDivina imagem com rosas aos pés\nÉ o amor\nDo alto homenagens em forma de flor\nQue esplendor!\n\nNa Guerra das Rosas, muito sangue derramou\nA ordem criada, por Dom Pedro imperador\nA Rosa de Hiroshima, poetinha criador\nA musa de Caymmi, que Cartola eternizou\nLinda mulher, a mais perfeita flor\n\nUm mar de Rosas de Ouro pra entregar Iemanjá...\nAbra os caminhos, minha escola vai passar!`,
+          fontesQuesito: [
+            { nome: 'YouTube (Samba 2027)', url: 'https://www.youtube.com/' },
+            { nome: 'Letras.mus.br', url: 'https://www.letras.mus.br/' },
+          ],
+        },
+      },
     },
     {
       slug: 'aguia-de-ouro',
@@ -780,6 +799,17 @@
       resumoIA: 'Comunidade experiente e bateria técnica. Ensaios marcados para 10/01 e 23/01 no Anhembi.',
       wiki: '%C3%81guia_de_Ouro',
       ordemDestaque: ['bateria', 'harmonia', 'enredo', 'evolucao', 'samba-enredo', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Aquiles da Vila, Fabiano Sorriso, Lucas Donato, Marcos Vinícius, Chico Maia, Gui Cruz, Fábio Gonçalves, Salgado Luz, Leandro Flecha, Wagner Forte e Gabriel Tadeu. Intérpretes: Douglinhas Aguiar e Serginho do Porto.',
+          letra: `Oxente!\nÉ sol que arde, é terra seca\nEu perguntei: meu Deus, o que será?\nPedi às mães benzedeiras, juremeiras\nE aos erveiros pra tristeza acabar\nMeu Padim Ciço faz milagre no sertão\nE cada reza seja nossa proteção\nVixi Maria, oia lá pro céu\nAnuviou...\nQuem sabe vem o chuvaréu\n\nMeu boi, bumba meu boi\nRoda ciranda nesse arraiá\nTem maracatu e cavalhada\nToca sanfoneiro, traz o povo inteiro\nPra dançar na arquibancada!\n\nViva, os milagreiros desse chão\nMeu São José e a Santa do trovão\nSão Pedro faz chuvê\nMandacaru vai florescer\nTu vens... Tu vens...\nJá escuto os teus sinais\nVou festejar a vitória da fé\nPegue seu par, vai começar\nPompéia te chama pro arrasta-pé!\n\nIsso aqui tá muito bom, tá bom demais!\nQuem tá fora quer entrar e quem tá dentro não sai\nAcreditar é minha sina\nEu sou da Águia nordestina!`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'unidos-de-vila-maria',
@@ -797,6 +827,17 @@
       resumoIA: 'Reedição lúdica e comunicativa. Já entra na pista no primeiro dia de ensaios técnicos (19/12) e volta em 16/01.',
       wiki: 'Unidos_de_Vila_Maria',
       ordemDestaque: ['samba-enredo', 'harmonia', 'enredo', 'comissao-de-frente', 'bateria', 'evolucao', 'mestre-sala-porta-bandeira', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Reedição de 2005. Compositores: Paulo da Magia, Vitor Santos, Makumba, Paulinho Chiclete e Toninho 44.',
+          letra: `A banda vai tocar... ô, ô, ô, ô!\nHoje tem alegria? Sim, senhor!\nO show vai começar, o povo vai aplaudir\nVila Maria e o grande circo vem aí!\n\nÉ pura emoção\nFaz meu coração... sonhar!\nVejam, é o circo da vida que vai passar!\nO sonho é arte\nQue parte rumo à realidade\nDo povo que não para de insistir\nNa corda bamba a sorrir\nQue usa a magia do artista\nDe balançar e não cair\n\nJá clareou, eu quero mais\nPaz e amor!\nVou sambar... porque\nO show tem que continuar!\n\nNo picadeiro da ilusão\nA fantasia arrasta a multidão\nNo palco da vida\nFadas que passeiam na imaginação\nHaja coração!\nÁgua que também entrou na dança\nÉ esperança,\nDe um amanhã melhor!\n\nÉ... são tantos circos diferentes\nSão emoções que de repente\nNos fazem apaixonar!\nE assim, as cortinas vão fechar\nMas nunca deixe de sonhar\nPois a magia não vai acabar!`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'independente-tricolor',
@@ -813,6 +854,14 @@
       resumoIA: 'Fecha o Acesso I no domingo (07/02). Observar nos ensaios de 10/01 e 16/01 a energia de canto e compactação.',
       wiki: 'Independente_Tricolor',
       ordemDestaque: ['harmonia', 'bateria', 'enredo', 'samba-enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Márcio André, Thiago Meiners, Myngauzinho, André Valêncio, Rafael Aranha, Sergião da Vila, Daniel Rizzo, Fabrício SP, Nederson Iglas e Rafael Tubino.',
+          letra: `Respeite os filhos do dendê\nÊ laroyê, pro senhor do amanhã\nE na poeira do chão do terreiro\nA Bahia, orun por inteiro, é de iaô, é de ogã\nNo candomblé do preceito e àdúrà\nSanta Trindade do meu altar\nBanho de abô, batismo de cada ori\nCatulagem firmada no axé, no mar...\nE todo dia 2 de fevereiro\nOferenda e capoeira pra rainha Iemanjá\n\nTem atabaque, toca o berimbau\nJangadeiro leva toda fé\nMoça baiana roda saia colorida\nPra ver a vida com sabor de acarajé\n\nAs ruas de Salvador foram paisagens\nLindas imagens, inspiração\nNo coração do Pelô, um cadinho de amor\nEm cada tinta, cada verso e canção\n"É doce morrer no mar"...\nPra seguir sonhando feito Gabriela\nO trio da Bahia, sentinela\nNo Opô Afonjá vem coroar os Obás de Xangô\nSob o machado e os tambores da macumba\nQue se cumpra a homenagem, Kabecilê Kaô\n\nAirá Odó! Oba ní sá, Airá Odó! (bis)\nNa Bahia de Caymmi, Jorge Amado e Carybé\nO alujá da Independente Tricolor`,
+          fontesQuesito: [{ nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' }],
+        },
+      },
     },
     {
       slug: 'x9-paulistana',
@@ -830,6 +879,17 @@
       resumoIA: 'Abre o domingo do Acesso I com um samba histórico. Ensaios técnicos em 19/12 e 15/01.',
       wiki: 'X-9_Paulistana',
       ordemDestaque: ['samba-enredo', 'harmonia', 'bateria', 'enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Reedição de 2003. Compositores: Royce do Cavaco, Léo do Cavaco e Edson Dino.',
+          letra: `Amanheceu\nVai clareando, um novo dia se anuncia\nÉ a X-9\nNa passarela feito um rio de alegria\nA mão de Deus abençoou\nSua água já foi cristalina\nPi ie rê, Jeribatiba\nUma história que fascina\nÉ o Rio Pinheiros\nPresente da mãe natureza\nRelembro o povo nativo a cantar\nEm seu leito a navegar\n\nCanoeiro, ê... Canoeiro, á...\nRemando, remando\nPra lá e pra cá\n(Ayê Yêo) Ayê Yêo Oxum (bis)\nClamava o negro pra se libertar\n\nEm busca de riquezas\nO bandeirante passou\nUsinas, turbinas giraram\nA energia chegou\nSão Paulo...\nCom o progresso, a poluição\nVive o tempo de degradação\nTemos que refletir\nMarginal Pinheiros:\nArquitetura, um pomar de cultura\n\nChora...\nA natureza implora\nSe o rio muda de curso (bis)\nPoderá mudar o curso da história`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'dom-bosco-de-itaquera',
@@ -846,6 +906,17 @@
       resumoIA: 'Enredo autoral e folclórico. Ensaios técnicos em 09/01 e 22/01 no Anhembi.',
       wiki: 'Dom_Bosco_de_Itaquera',
       ordemDestaque: ['enredo', 'harmonia', 'bateria', 'evolucao', 'samba-enredo', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Gui Cruz, Douglas Chocolate, Darlan Alves, Portuga, Imperial, Luciano Rosa, Vitor Gabriel, Reinaldo Marques, Cacá Mascarenhas e Willian Tadeu.',
+          letra: `Senhora dona da casa, dê licença pra contar\nA magia que encanta as matracas ao luar\nEle é forte destemido, aportou no Brasil\nDesejo de Catirina, sacrifício que surgiu\nTouro Negro do Guaré, desafio por amor\nNa peleja da vida, vibra o couro do tambor\nCicatrizes nas campinas, esperança sem dor\nÉ memória ancestral... (Ancestral)\nTodo bem venceu o mal\n\nÊ Boi... No suor dos Guajajaras\nNo batuque proibido, resistência é toada\nÊêê Boi... Ê Boi da Cara Preta\nO vaqueiro encantado não tem medo de careta\n\nPartiu meu cazumbá, no rio-mar, é soberano\nBrinquedo de criança, na chegança, meu boi de pano\nDança o sagrado pelo tempo\nE acende o segredo no céu feito fogueira\nEngerando a paixão, no coração, quando o bicho vira estrela\nPega na cara do boi, cuida pra não escapar\nQuem tem fé agarra ele; quem não tem que vá pra lá\n\nVaqueirada me chamou, vou bater caixa de guerra (bis)\nA Dom Bosco encantada, ninguém segura\nQuero ver desafiar, o meu boi solto na rua`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'morro-da-casa-verde',
@@ -862,19 +933,130 @@
       resumoIA: 'Enredo de identidade forte e bateria tradicional. Ensaio técnico marcado para 17/01.',
       wiki: 'Morro_da_Casa_Verde',
       ordemDestaque: ['bateria', 'enredo', 'harmonia', 'samba-enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Celsinho Mody, Rubens Gordinho, Thiago de Souza, Douglas Chocolate, André Ricardo, Márcia Macedo e Juninho FPA.',
+          letra: `A lua brilha feito candeia\nIlumina a aldeia sob o encanto do pajé\nEu vim de longe com minha corrente forte\nOnde a vida vence a morte\nNos mistérios desse chão\nTrago no peito o canto que vem da mata\nFeito flecha que desata\nMeus caminhos no sertão\n\nYaya plantei na pedra\nNa pedra eu plantei a flor (bis)\nSemente que brotou foi a Jurema\nA justiça não tem pena daquele que o mal plantou (bis)\n\nDefuma ê! Defuma ê, camará! (bis)\n\nTrago imburana de cheiro, Angico e Vajucá,\nCachimbo de aroeira, o vinho do Juremá\n"Etâ Jurema, Etâ etâ Juremá" (bis)\n\nBate no couro embalando o maracá\nMe chamo José de Aguiar!\nAgora eu quero ver\nMalandro não pode correr!\nDe terno branco, quem vem?\nSamba no pé pra quem tem!\nMas não ando só, mainha, não ando só!\nQuando enfrento uma demanda, nem amasso o paletó\n\nFumaça subiu o morro\nOlha só quem vem de lá\nVem saravá, Seu Zé, vem saravá\nÉ o Rei do Catimbó, o seu ponto eu vou riscar!`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'SASP Carnaval', url: 'https://sasp.com.br' },
+          ],
+        },
+      },
     },
 
     // ==================== ACESSO II (10) ====================
-    { slug: 'nene-de-vila-matilde', nome: 'Nenê de Vila Matilde', sigla: 'NVM', grupo: 'acesso2', cores: ['#2563eb', '#f8fafc'], carnavalesco: 'Chico Ângelo', dataDesfile: '30/01/2027 (Sábado)', ordem: 6, enredo: 'Mulheres de Palmares: A Liberdade tem Rosto de Mulher', explicacaoEnredo: 'Exalta as guerreiras e lideranças femininas do Quilombo dos Palmares como Dandara e Aqualtune.', sinopseOficial: { divulgada: false }, resumoIA: 'Tradição e comunidade forte no Acesso II. Ensaio técnico já na abertura da temporada (19/12).', wiki: 'Nen%C3%AA_de_Vila_Matilde' },
-    { slug: 'unidos-do-peruche', nome: 'Unidos do Peruche', sigla: 'PER', grupo: 'acesso2', cores: ['#16a34a', '#facc15'], carnavalesco: 'Mauro Pegoraro (Xuxa)', dataDesfile: '30/01/2027 (Sábado)', ordem: 3, enredo: 'Filhos de Mãe Preta', reeditado: true, explicacaoEnredo: 'Reedição do histórico enredo de 1988 celebrando a maternidade negra e a ancestralidade.', sinopseOficial: { divulgada: false }, resumoIA: 'Reedição de samba clássico tende a empolgar na pista. Ensaio técnico em 19/12.', wiki: 'Unidos_do_Peruche', ordemDestaque: ['samba-enredo', 'harmonia', 'bateria', 'enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'] },
-    { slug: 'camisa-12', nome: 'Camisa 12', sigla: 'C12', grupo: 'acesso2', cores: ['#111827', '#f8fafc'], carnavalesco: 'Delmo de Moraes, Fernando Dias e Lenon Vidal', dataDesfile: '30/01/2027 (Sábado)', ordem: 10, enredo: 'Meu Terreiro é Protegido: Ogunhê, a Força que Atravessa o Tempo', explicacaoEnredo: 'Saudação a Ogum e aos terreiros de fé, destacando proteção, coragem e tradições afro-brasileiras.', sinopseOficial: { divulgada: false }, resumoIA: 'Fecha o desfile do Acesso II (30/01). Ensaio técnico em 10/01.', wiki: 'Camisa_12' },
-    { slug: 'unidos-de-sao-lucas', nome: 'Unidos de São Lucas', sigla: 'USL', grupo: 'acesso2', cores: ['#dc2626', '#facc15'], carnavalesco: 'Danilo Dantas', dataDesfile: '30/01/2027 (Sábado)', ordem: 7, enredo: "N'Kodya: O Poder Supremo Africano", explicacaoEnredo: 'Celebra a sabedoria, realeza e poder espiritual das tradições africanas ancestrais.', sinopseOficial: { divulgada: false }, resumoIA: 'Projeto conduzido por Danilo Dantas. Ensaio técnico em 19/12.', wiki: 'Unidos_de_S%C3%A3o_Lucas' },
-    { slug: 'imperador-do-ipiranga', nome: 'Imperador do Ipiranga', sigla: 'IMP', grupo: 'acesso2', cores: ['#16a34a', '#facc15'], carnavalesco: 'Romulo Souza', dataDesfile: '30/01/2027 (Sábado)', ordem: 5, enredo: 'Xetruá, Boiadeiro! A Saga de Fé e Luz no Cruzeiro de Bom Jesus da Lapa', explicacaoEnredo: 'Homenagem à entidade Boiadeiro e às romarias de fé em Bom Jesus da Lapa.', sinopseOficial: { divulgada: false }, resumoIA: 'Enredo popular e devocional. Ensaio técnico marcado para 15/01.', wiki: 'Imperador_do_Ipiranga' },
-    { slug: 'torcida-jovem', nome: 'Torcida Jovem', sigla: 'TJ', grupo: 'acesso2', cores: ['#111827', '#f8fafc'], carnavalesco: 'Comissão de Carnaval', dataDesfile: '30/01/2027 (Sábado)', ordem: 8, enredo: 'Porto de Santos: O Mundo se Encontra Aqui', explicacaoEnredo: 'A história, diversidade cultural e importância do maior porto da América Latina.', sinopseOficial: { divulgada: false }, resumoIA: 'Tema de fácil leitura visual e conexão com a comunidade. Ensaio técnico em 15/01.', wiki: 'Torcida_Jovem_(escola_de_samba)' },
-    { slug: 'imperatriz-da-pauliceia', nome: 'Imperatriz da Paulicéia', sigla: 'IDP', grupo: 'acesso2', cores: ['#2563eb', '#facc15'], carnavalesco: 'Fran da Vila, Francis e Leandro', dataDesfile: '30/01/2027 (Sábado)', ordem: 4, enredo: 'Ideval, Dom Marcos e Paulistinha: Os Poetas da Pauliceia', explicacaoEnredo: 'Tributo a grandes compositores e baluartes que escreveram a história do samba paulistano.', sinopseOficial: { divulgada: false }, resumoIA: 'Enredo afetivo voltado à memória do samba de São Paulo. Ensaio técnico em 08/01.', wiki: 'Imperatriz_da_Paulic%C3%A9ia' },
-    { slug: 'unidos-de-santa-barbara', nome: 'Unidos de Santa Bárbara', sigla: 'USB', grupo: 'acesso2', cores: ['#dc2626', '#f8fafc'], carnavalesco: 'Jair Souza', dataDesfile: '30/01/2027 (Sábado)', ordem: 1, enredo: 'Laroyê Pombo Gira: Salve a Força da Mulher', explicacaoEnredo: 'Homenagem à ancestralidade, coragem e empoderamento feminino sob a simbologia de Pombo Gira.', sinopseOficial: { divulgada: false }, resumoIA: 'Abre oficialmente a temporada de desfiles da Liga-SP (30/01) e os ensaios técnicos (19/12).', wiki: 'Unidos_de_Santa_B%C3%A1rbara' },
-    { slug: 'brinco-da-marquesa', nome: 'Brinco da Marquesa', sigla: 'BDM', grupo: 'acesso2', cores: ['#7c3aed', '#facc15'], carnavalesco: 'Comissão de Carnaval', dataDesfile: '30/01/2027 (Sábado)', ordem: 2, enredo: 'O Brinco É Só Felicidade!', explicacaoEnredo: 'Celebração vibrante da alegria, das festas populares e da identidade da agremiação.', sinopseOficial: { divulgada: false }, resumoIA: 'Proposta leve e festiva. Ensaio técnico em 19/12.', wiki: 'Brinco_da_Marquesa' },
-    { slug: 'primeira-da-cidade-lider', nome: 'Primeira da Cidade Líder', sigla: 'PCL', grupo: 'acesso2', cores: ['#2563eb', '#dc2626'], carnavalesco: 'Comissão de Carnaval', dataDesfile: '30/01/2027 (Sábado)', ordem: 9, enredo: 'Enredo 2027 ainda não divulgado oficialmente', explicacaoEnredo: 'Aguardando divulgação oficial do enredo pela agremiação e pela Liga-SP.', sinopseOficial: { divulgada: false }, resumoIA: 'Aguardando divulgação oficial do tema e desempenho no ensaio técnico de 08/01.', wiki: 'Primeira_da_Cidade_L%C3%ADder' },
+    {
+      slug: 'nene-de-vila-matilde', nome: 'Nenê de Vila Matilde', sigla: 'NVM', grupo: 'acesso2', cores: ['#2563eb', '#f8fafc'], carnavalesco: 'Chico Ângelo', dataDesfile: '30/01/2027 (Sábado)', ordem: 6, enredo: 'Mulheres de Palmares: A Liberdade tem Rosto de Mulher', explicacaoEnredo: 'Exalta as guerreiras e lideranças femininas do Quilombo dos Palmares como Dandara e Aqualtune.', sinopseOficial: { divulgada: false }, resumoIA: 'Tradição e comunidade forte no Acesso II. Ensaio técnico já na abertura da temporada (19/12).', wiki: 'Nen%C3%AA_de_Vila_Matilde',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Tonn Queiroz, Renato Machado, Fabiano Sorriso e Santaninha.',
+          letra: `A eternizar a face oculta da história\nAo declarar pertencimento e memória\nDesde a infância, o destino\nDeu tom feminino à negra missão\nUma aprendiz de griô\nSemeou o amor e a libertação\nOutra guerreira encarnou\nDeu seu nome e cuidou, fiel combatente\n\nKalunga é força pra quem sonhar\nMatamba é vento de paz na guerra\nE Dandalunda banha a fé que não se apaga\nPalmares... vive na mulher que não se cala!\n\nInspiração ao lutar\nPela justiça do olhar\nGinga pro seu camará, mata por dia um leão\nTens a arma contra a repressão\nFaz... herança viva pulsar\nE o seu legado ocupar\nLugares que conquistou\n\nNegra-flor...\nO meu respeito é gigante\nMas não seria o bastante...\nPra exaltar seu valor\nEm forma de canto e samba no pé\nA liberdade tem cor... tem rosto de mulher!\n\nLá vem a Nenê... pra te emocionar!\nÉ preta na cor, mulher quilombola, deixa ela sambar!`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }],
+        },
+      },
+    },
+    {
+      slug: 'unidos-do-peruche', nome: 'Unidos do Peruche', sigla: 'PER', grupo: 'acesso2', cores: ['#16a34a', '#facc15'], carnavalesco: 'Mauro Pegoraro (Xuxa)', dataDesfile: '30/01/2027 (Sábado)', ordem: 3, enredo: 'Filhos de Mãe Preta', reeditado: true, explicacaoEnredo: 'Reedição do histórico enredo de 1988 celebrando a maternidade negra e a ancestralidade.', sinopseOficial: { divulgada: false }, resumoIA: 'Reedição de samba clássico tende a empolgar na pista. Ensaio técnico em 19/12.', wiki: 'Unidos_do_Peruche', ordemDestaque: ['samba-enredo', 'harmonia', 'bateria', 'enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Reedição de 1988. Compositores: Benê e Joaquinzinho.',
+          letra: `Atôtô Obaluaiê (bis)\nVem, oh claridade\nA Peruche canta a liberdade\n\nÊh, Mãe África\nEspalhando seus filhos no mundo\nEsse banzo tão profundo\nQue desperta num segundo\nQuando alegre a caminhar\nTantas estrelas a brilhar ao léu\nNão é brinquedo de Isabel\nPixinguinha e Clementina\nUma força que domina\nUma luz que vem do céu\n\nOiá, ieo\nDa raiz a flor mais bela\nOiá, ieo\nÉ Zumbi, é Luther King e Mandela\n\nNegras pedras preciosas\nLevam o barco a remar\nEssa gente tão formosa\nIlumina meu cantar\nQuilombo, um canto livre ecoou\nMalê Jeje, filho de Zambi\nAnuanas que vem de nagô\n\nFilhos de mãe preta\nNetos de Iorùbá\nContagiando o mundo\nExaltando os orixás`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }, { nome: 'Sambarío', url: 'https://www.sambariocarnaval.com/' }],
+        },
+      },
+    },
+    {
+      slug: 'camisa-12', nome: 'Camisa 12', sigla: 'C12', grupo: 'acesso2', cores: ['#111827', '#f8fafc'], carnavalesco: 'Delmo de Moraes, Fernando Dias e Lenon Vidal', dataDesfile: '30/01/2027 (Sábado)', ordem: 10, enredo: 'Meu Terreiro é Protegido: Ogunhê, a Força que Atravessa o Tempo', explicacaoEnredo: 'Saudação a Ogum e aos terreiros de fé, destacando proteção, coragem e tradições afro-brasileiras.', sinopseOficial: { divulgada: false }, resumoIA: 'Fecha o desfile do Acesso II (30/01). Ensaio técnico em 10/01.', wiki: 'Camisa_12',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Turko, Rafa do Cavaco, Cláudio Russo, Augusto e Imperial.',
+          letra: `Onirê! Abre os caminhos\nPra que eu possa reverter\nE superar qualquer demanda que virá\nA injustiça não derruba o seu ilê\nOgum... A ferramenta nasce da sabedoria\nA evolução essencial no dia a dia\nCom tecnologias ancestrais\nOgum... É chama que forja o aço\nMetalurgia que abre o espaço\nPra reluzir o panteão dos Orixás\n\nNo peito a coragem e proteção\nEm meu terreiro, ô guerreiro guardião\nNa sua lança, confiança que não falha\nEnfrentar o dia a dia pra vencer toda batalha\n\nÔôô! Sua luta, meu destino\nConfiar no paladino do poder que move o mundo\nEm você tenho a força coletiva\nO suor que banha a vida é o desejo mais profundo\nRenasce a cada amanhecer, caminhos que vou desfilar\nAs armas me fazem vencer, Senhor, eu não posso parar\nEntrego a ti meu Ori, é tempo de transformação\nPatakori! Traz a vitória pro meu pavilhão\n\nAkorô ê Mariwô! Akorô Babá (bis)\nCamisa 12, filho teu não cai\nMeu santo é protetor, Ogunhê, meu Pai`,
+          fontesQuesito: [{ nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' }],
+        },
+      },
+    },
+    {
+      slug: 'unidos-de-sao-lucas', nome: 'Unidos de São Lucas', sigla: 'USL', grupo: 'acesso2', cores: ['#dc2626', '#facc15'], carnavalesco: 'Danilo Dantas', dataDesfile: '30/01/2027 (Sábado)', ordem: 7, enredo: "N'Kodya: O Poder Supremo Africano", explicacaoEnredo: 'Celebra a sabedoria, realeza e poder espiritual das tradições africanas ancestrais.', sinopseOficial: { divulgada: false }, resumoIA: 'Projeto conduzido por Danilo Dantas. Ensaio técnico em 19/12.', wiki: 'Unidos_de_S%C3%A3o_Lucas',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Bruno Leite e Ricardinho Olaria.',
+          letra: `Coroa de preto, poder encantado\nMeu amuleto sagrado\nVou te levar na palma da mão\nAbrindo os caminhos pra ser campeão\n\nSob as bênçãos da Mãe África\nVai São Lucas pelo tempo viajar\nPra história reviver\nNo reino do Kongo emana a voz do saber\nÉ tão divina sua criação\nHerança viva dos meus ancestrais\nCoroando a realeza\nSe fez um império de glória\nQue o povo Bakongo criou\nEm solo africano eternizou\n\nNem ganância nem cobiça\nSuplantaram seu valor\nNa batalha por justiça\nResistiu à ambição do invasor\n\nQuem renega N'Kodya não consegue superar\nLançados ao mar de tristeza transformam o seu caminhar\nSerá que o guardião levou embora?\nSerá que está no céu de Angola a brilhar?\nNo meu Opon Ifá eu vi e no meu coração senti\nUm novo amanhã há de chegar`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }],
+        },
+      },
+    },
+    {
+      slug: 'imperador-do-ipiranga', nome: 'Imperador do Ipiranga', sigla: 'IMP', grupo: 'acesso2', cores: ['#16a34a', '#facc15'], carnavalesco: 'Romulo Souza', dataDesfile: '30/01/2027 (Sábado)', ordem: 5, enredo: 'Xetruá, Boiadeiro! A Saga de Fé e Luz no Cruzeiro de Bom Jesus da Lapa', explicacaoEnredo: 'Homenagem à entidade Boiadeiro e às romarias de fé em Bom Jesus da Lapa.', sinopseOficial: { divulgada: false }, resumoIA: 'Enredo popular e devocional. Ensaio técnico marcado para 15/01.', wiki: 'Imperador_do_Ipiranga',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Xandinho Nocera, Nando do Cavaco, André Filosofia, Daniel Covo, Vinicius Nobre, Alcides Jr., Dr. Edson, Diley Machado e Ronny Pótolski.',
+          letra: `Xetrô marrumbá, xetrô, xetruá\nSalve o boiadeiro, saravá\nXetrô marrumbá, xetrô (bate o tambor)\nSou Ipiranga, sou Imperador\n\nNo chão rachado, castigado no sertão\nMeu povo pede clemência\nMandacaru é alento, proteção\nFloresce a resistência\nVaqueiro ê! Vaqueiro ah! Sopra o berrante ao me anunciar\nVaqueiro ê! Vaqueiro ah! Solta, segura, deixa cavalgar\nSou mais um filho sertanejo\nCom coragem e fé sigo o cortejo\nNa romaria, peguei a estrada\nFiz meu altar em Bom Jesus da Lapa\n\nLinda morena, sou boiadeiro "sô"\nEncontrei nessa porteira, meu amor maior\nMorena linda, tenha dó\nNão abandone esse cabra, você é o meu xodó\n\nDessa toada, nunca mais eu vou voltar\nFiz a passagem, Laroyê Exu, Mojubá!\nEternizado, vi minha alma renascer\nUm cavaleiro de Ogum! Ogunhê\nEnsinamentos de Odé! Ervas Ewê!\nKabecilê! Kaô! Meu pai Xangô, nos ventos de Oyá!\nEm Aruanda fui morar, sou "pedrinha miudinha"\nFirmo ponto no Congá, jogo o laço no terreiro!\nBate palma macumbeiro, a gira vai começar!`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }],
+        },
+      },
+    },
+    {
+      slug: 'torcida-jovem', nome: 'Torcida Jovem', sigla: 'TJ', grupo: 'acesso2', cores: ['#111827', '#f8fafc'], carnavalesco: 'Comissão de Carnaval', dataDesfile: '30/01/2027 (Sábado)', ordem: 8, enredo: 'Porto de Santos: O Mundo se Encontra Aqui', explicacaoEnredo: 'A história, diversidade cultural e importância do maior porto da América Latina.', sinopseOficial: { divulgada: false }, resumoIA: 'Tema de fácil leitura visual e conexão com a comunidade. Ensaio técnico em 15/01.', wiki: 'Torcida_Jovem_(escola_de_samba)',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Capuava ABC, Glauco do Cavaco, Maurício Rocha Jr., Rafa Hecht, Dodô Ananias, Baco, Ricardo Bernardes, Alex do Cavaco, Ygor Dla Sant e Vila Ede. Intérprete: Ivan Ribeiro.',
+          letra: `Embarcar no navio da Jovem, eu vou\nNa imensidão azul de amor\nOnde o meu coração escolheu aportar\nE fez de Santos o nosso lugar!\n\nLembro, ainda menino\nOuvia um apito à beira do cais\nFui o capitão da brincadeira\nNos trapiches de madeira não esqueço jamais\nCheiro de café misturado à maresia\nEm cada manhã a cidade sorria\nTerra de grandes barões, destino de tantas nações\nA irmandade a prosperar\nEstivadores com o brilho no olhar\nAos pés de um dom divino, o povo coroou\nNa "Vila", o rei da bola se consagrou\n\nOh Inaê, senhora do mar\nOdoyá, mamãe sereia\nE no balanço das águas de Yemanjá\nAbre caminhos... vou navegar\n\nNa madrugada, a neblina revelou\nSegredos do velho armazém\nEntre sacas e sombras o mistério assombrou\nDe geração em geração, no vai e vem do novo cais\nInovação transforma os terminais\nNo Valongo, a memória volta a sorrir\nHoje o mundo inteiro se encontra aqui\nMeu Porto é o destino da felicidade`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }, { nome: 'YouTube', url: 'https://www.youtube.com/' }],
+        },
+      },
+    },
+    {
+      slug: 'imperatriz-da-pauliceia', nome: 'Imperatriz da Paulicéia', sigla: 'IDP', grupo: 'acesso2', cores: ['#2563eb', '#facc15'], carnavalesco: 'Fran da Vila, Francis e Leandro', dataDesfile: '30/01/2027 (Sábado)', ordem: 4, enredo: 'Ideval, Dom Marcos e Paulistinha: Os Poetas da Pauliceia', explicacaoEnredo: 'Tributo a grandes compositores e baluartes que escreveram a história do samba paulistano.', sinopseOficial: { divulgada: false }, resumoIA: 'Enredo afetivo voltado à memória do samba de São Paulo. Ensaio técnico em 08/01.', wiki: 'Imperatriz_da_Paulic%C3%A9ia',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Gui Cruz, Rafael Falanga, Marçal, Imperial, Portuga, Clayton Reis, Luizão, Luciano Rosa, Reinaldo Marques, Willian Tadeu e Vitor Gabriel.',
+          letra: `O samba se curvou à poesia\nE fez minha São Paulo renascer\nÉ batuque de terreiro\nVelho fundamento ao anoitecer\nEu vi... nas várzeas a retinta inspiração\nBordando fio a fio um pavilhão\nMalandragem que o tempo imortaliza\nÉ banzo que nego tem\nDo Orun, canta o poeta\nQuem avisa é o baliza!\n\nChama Paulistinha, chama Ideval\nE o Dom que é imortal, pra coroar a ideia\nDesse encontro, um samba nascerá\nPro povo se emocionar\nDesvairar a Pauliceia!\n\nEra de manhã, Narainã chegou...\nVem a realeza de Aruanda\nEis a linda Mariana, todo esplendor\nPoetas que a tantos sonhos deram vida\nFizeram as peles muito mais unidas\nE hoje vem meu samba coroar!\n\nDerrama todo axé na avenida\nEspanta intriga e deixa o povo vadiar\nÉ preto o tambor da consagração\nCaneta de ouro em mais um refrão\nUm verso, um acorde e a negra raiz\nCompõem a vitória da Imperatriz`,
+          fontesQuesito: [{ nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' }],
+        },
+      },
+    },
+    {
+      slug: 'unidos-de-santa-barbara', nome: 'Unidos de Santa Bárbara', sigla: 'USB', grupo: 'acesso2', cores: ['#dc2626', '#f8fafc'], carnavalesco: 'Jair Souza', dataDesfile: '30/01/2027 (Sábado)', ordem: 1, enredo: 'Laroyê Pombo Gira: Salve a Força da Mulher', explicacaoEnredo: 'Homenagem à ancestralidade, coragem e empoderamento feminino sob a simbologia de Pombo Gira.', sinopseOficial: { divulgada: false }, resumoIA: 'Abre oficialmente a temporada de desfiles da Liga-SP (30/01) e os ensaios técnicos (19/12).', wiki: 'Unidos_de_Santa_B%C3%A1rbara',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Jorginho Soares, Edivaldo Gonçalves e André Ricardo.',
+          letra: `É laroyê, é laroyê, é laroyê\nÊ mojubá, ê mojubá, ê mojubá\nDe saia rodada, Lebara que gira\nEla é dama... é rainha\nNão nasceu pra se curvar\n\nArreda homem que aí vem mulher\nCom a força da cura e sabedoria\nNem mesmo o fogo da Inquisição\nQueimou o encanto e a feitiçaria\nMeu sentinela, guardião da encruzilhada\nVela acesa iluminada pra proteger\nPortal sagrado, o ventre da vida\nA luz da jornada, o verdadeiro poder\n\nMulher... deusa do povo\nQue vence demanda pra sobreviver\nLutar é rotina, trabalha e ensina\nOh mãe guerreira, me orgulho de você\n\nO sangue na terra, brotou margarida\nMaria cuidou da ferida\nDas flores desse meu jardim\nNão é não, vê se aprende a me respeitar\nQuem manda em mim sou eu, iaiá\nUm laço de amor e paz\nGeledés... herança preta, fé nos ancestrais\nDas yabás, a negra voz\nSanta Bárbara, Oyá por nós`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }],
+        },
+      },
+    },
+    {
+      slug: 'brinco-da-marquesa', nome: 'Brinco da Marquesa', sigla: 'BDM', grupo: 'acesso2', cores: ['#7c3aed', '#facc15'], carnavalesco: 'Comissão de Carnaval', dataDesfile: '30/01/2027 (Sábado)', ordem: 2, enredo: 'O Brinco É Só Felicidade!', explicacaoEnredo: 'Celebração vibrante da alegria, das festas populares e da identidade da agremiação.', sinopseOficial: { divulgada: false }, resumoIA: 'Proposta leve e festiva. Ensaio técnico em 19/12.', wiki: 'Brinco_da_Marquesa',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Buiu Muleke Travesso, Cacá Camargo e Tuca Maia.',
+          letra: `A minha escola é só felicidade\nInvade seu coração\nCantando nos braços do povo\nOlha o Brinco aí de novo!\n\nDe onde vem a alegria dessa gente?\nUma semente que insiste em brotar\nEstá no olhar infantil\nBorboletas no ar a bailar\nNum lindo arco-íris no céu\nE no circo a chegar\nBasta ter fé e ouvir a voz\nDo bem que existe em nós\n\nVou daqui pra lá e trazer pra cá a bonança\nPois essa vida é um perde e ganha, meu bem\nMas quem batalha sempre alcança\n\nQuero celebrar a vida\nDar valor a quem eu amo\nValeu a pena lutar e se sacrificar\nA vitória vem!\nE hoje, nessa festa colorida\nVamos pra avenida, extravasar\nReceba o meu sorriso\nÉ dia de comemorar`,
+          fontesQuesito: [{ nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }, { nome: 'YouTube', url: 'https://www.youtube.com/' }],
+        },
+      },
+    },
+    {
+      slug: 'primeira-da-cidade-lider', nome: 'Primeira da Cidade Líder', sigla: 'PCL', grupo: 'acesso2', cores: ['#2563eb', '#dc2626'], carnavalesco: 'Pai Léo', dataDesfile: '30/01/2027 (Sábado)', ordem: 9, enredo: 'David Assayag: A Voz da Amazônia', explicacaoEnredo: 'Homenagem ao levantador de toadas David Assayag, celebrando Parintins, a cultura amazônica e os povos indígenas.', sinopseOficial: { divulgada: false }, resumoIA: 'Enredo amazônico assinado por Pai Léo e cantado por Igor Vianna. Ensaio técnico em 08/01.', wiki: 'Primeira_da_Cidade_L%C3%ADder',
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Rafa Cria, Bruno Dallari, Ayr Júnior, Rafael Falanga, Rafael Moreira, Portuga, Vitor Gabriel, Gui Cruz, Luciano Rosa, Darlan Alves, Pai Léo, Rodolfo Minuetto, Rodrigo Minuetto e parceria. Intérprete: Igor Vianna.',
+          letra: `Ecoam tambores na ribeira\nToré que clareia o fundo do rio\nDesperta o sobrenatural\nA chama ancestral que o tempo luziu\nE no banzeiro vai descendo o rio mar\nRenasce no sagrado de Anhum\nMelodia incomum\nSateré Mawé\nO meu sangue é Haussá\n\nHey Ah Hey\nEncantaria quando vibram Maracás\nHey Ah Hey\nO meu batuque é Caiapó, é Carajá\n\nDeságua em romaria\nA fé infinita, um pranto que rola\nNossa Senhora do Carmo\nDá vida ao sagrado que se renova\nMe chamam menino David\nA voz de Parintins, dos caboclos em festa\nNo azul das estrelas do céu\nNo vermelho cinzel dessa linda aquarela\nMostrando ao mundo meu valor\nO brilho e a expressão da minha cor\n\nPerreché Tupinambá... Auê Auá (bis)\nA minha voz, treme terra na floresta\nCidade Líder vai incorporar`,
+          fontesQuesito: [{ nome: 'SRzd Carnaval SP', url: 'https://www.srzd.com/carnaval/sao-paulo/' }, { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' }],
+        },
+      },
+    },
   ];
 
   const MANUAL_MAP = Object.fromEntries(MANUAL_2027.map((q) => [q.id, q]));
