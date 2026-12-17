@@ -513,7 +513,7 @@
     });
   }
 
-  // ==================== PÁGINA DA ESCOLA ====================
+  // ==================== PÁGINA DA ESCOLA (HÍBRIDA DEFINITIVA) ====================
   function renderSchoolDetail(slug) {
     setActiveNav('desfiles');
     const s = SCHOOLS.find((x) => x.slug === slug);
@@ -522,9 +522,13 @@
       return;
     }
 
+    const sambaData = s.quesitos['samba-enredo'];
+    const enredoData = s.quesitos['enredo'];
+    const setores = enredoData?.blocos?.[0]?.itens || [];
+
     const sinopseAction = s.sinopseOficial?.divulgada
-      ? `<button type="button" id="open-sinopse" class="btn btn-accent" style="margin-top:14px">Ler sinopse oficial</button>`
-      : `<p class="muted" style="font-size:13px;margin-top:12px">Sinopse oficial não divulgada.</p>`;
+      ? `<button type="button" id="open-sinopse" class="btn btn-accent" style="margin-top:12px">Ler sinopse oficial</button>`
+      : `<p class="muted" style="font-size:13px;margin-top:10px">Sinopse oficial não divulgada.</p>`;
 
     appEl.innerHTML = `
       <a href="#/desfiles" class="muted" style="font-size:13px">‹ Desfiles</a>
@@ -532,99 +536,184 @@
       <div style="display:flex;align-items:center;gap:16px;margin-top:16px">
         ${flagHTML(s, true)}
         <div style="min-width:0">
-          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-            <span class="tag tag-accent">${GROUPS[s.grupo].nome}</span>
-            <span class="muted" style="font-size:13px">${s.ordem}ª, ${s.dataDesfile}</span>
-          </div>
-          <h1 class="page-title" style="margin-top:4px">${s.nome}</h1>
+          <h1 class="page-title">${s.nome}</h1>
+          <p class="muted" style="font-size:13px;margin-top:2px">${GROUPS[s.grupo].nome} · ${s.ordem}ª a desfilar · ${s.dataDesfile}</p>
         </div>
       </div>
 
-      <section class="section">
-        <div class="panel">
-          <span class="muted" style="font-size:12px;text-transform:uppercase;font-weight:600">Enredo 2027</span>
-          <h2 style="font-size:18px;margin-top:4px;color:var(--accent)">${s.enredo}</h2>
-          <p style="font-size:14px;margin-top:10px;color:#d4d6e0">${s.explicacaoEnredo}</p>
-          ${sinopseAction}
-        </div>
-      </section>
+      <div class="tab-bar" id="school-tabs">
+        <button type="button" class="tab-btn active" data-tab="enredo">Enredo</button>
+        <button type="button" class="tab-btn" data-tab="samba">Samba</button>
+        <button type="button" class="tab-btn" data-tab="quesitos">Quesitos</button>
+      </div>
 
-      <section class="section">
-        <div class="section-head">
-          <h2>Quesitos</h2>
-          <span class="muted" style="font-size:12px">Ordem provável de destaque</span>
-        </div>
-        <div class="list">
-          ${s.ordemDestaque
-            .map((qId, idx) => {
-              const qManual = MANUAL_MAP[qId];
-              const qData = s.quesitos[qId];
-              return `
-              <a href="#/escola/${s.slug}/quesito/${qId}" class="quesito-btn">
-                <div class="list-row-left">
-                  <span class="q-pos mono ${idx < 3 ? 'q-pos-top' : ''}">${idx + 1}º</span>
-                  <span class="row-title">${qManual.nome}</span>
-                </div>
-                <div style="display:flex;align-items:center;gap:8px">
-                  ${statusTag(qData.status)}
-                  <span class="muted">›</span>
-                </div>
-              </a>`;
-            })
-            .join('')}
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2>Ensaios técnicos</h2>
-        </div>
-        <div class="list">
-          ${
-            s.ensaios.length
-              ? s.ensaios
-                  .map(
-                    (e) => `
-              <div class="list-row">
-                <span class="row-title">${formatDateBR(e.data)}, ${e.dia}</span>
-                <span class="mono accent" style="font-size:13px">${e.horario}</span>
-              </div>`
-                  )
-                  .join('')
-              : '<p class="muted" style="font-size:13px;padding:12px 0">Agenda em atualização.</p>'
-          }
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2>Fontes</h2>
-        </div>
-        <div class="chips">
-          ${s.fontes.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="chip">${f.nome} ↗</a>`).join('')}
-        </div>
-      </section>
+      <div id="school-tab-panel" style="margin-top:20px"></div>
     `;
 
     hydrateFlags();
 
-    const sinopseBtn = document.getElementById('open-sinopse');
-    if (sinopseBtn) {
-      sinopseBtn.addEventListener('click', () => {
-        const sin = s.sinopseOficial;
-        openModal(
-          `<div><span class="muted" style="font-size:12px">Sinopse oficial</span><h3>${s.nome}</h3></div>`,
-          `
-            <p class="accent" style="font-weight:600">${s.enredo}</p>
-            <div class="detail-block">
-              <h4>Tópicos divulgados pela escola</h4>
-              <ul>${sin.topicos.map((t) => `<li>${t}</li>`).join('')}</ul>
-            </div>
-            <a href="${sin.url}" target="_blank" rel="noreferrer" class="btn btn-accent">Abrir fonte oficial (${sin.fonteNome}) ↗</a>
-          `
-        );
-      });
+    const panel = document.getElementById('school-tab-panel');
+    let openQuesitoId = null;
+
+    function bindSinopse() {
+      const sinopseBtn = document.getElementById('open-sinopse');
+      if (sinopseBtn) {
+        sinopseBtn.addEventListener('click', () => {
+          const sin = s.sinopseOficial;
+          openModal(
+            `<div><span class="muted" style="font-size:12px">Sinopse oficial</span><h3>${s.nome}</h3></div>`,
+            `
+              <p class="accent" style="font-weight:600">${s.enredo}</p>
+              <div class="detail-block">
+                <h4>Tópicos divulgados pela escola</h4>
+                <ul>${sin.topicos.map((t) => `<li>${t}</li>`).join('')}</ul>
+              </div>
+              <a href="${sin.url}" target="_blank" rel="noreferrer" class="btn btn-accent">Abrir fonte oficial (${sin.fonteNome}) ↗</a>
+            `
+          );
+        });
+      }
     }
+
+    function drawTab(tab) {
+      if (tab === 'enredo') {
+        const fontesEnredo =
+          enredoData?.fontesQuesito?.length
+            ? `<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${enredoData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
+            : '';
+
+        panel.innerHTML = `
+          <div class="timeline-step">
+            <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Enredo 2027 · ${s.carnavalesco}</div>
+            <strong class="accent" style="font-size:17px;display:block;margin-top:4px">${s.enredo}</strong>
+            <p style="font-size:14px;color:#d4d6e0;margin-top:8px">${s.explicacaoEnredo}</p>
+            ${sinopseAction}
+            ${fontesEnredo}
+          </div>
+          ${
+            setores.length
+              ? setores
+                  .map(
+                    (st, i) => `
+                <div class="timeline-step">
+                  <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Setor ${i + 1}</div>
+                  <p style="font-size:14px;color:#e4e6f0;margin-top:4px">${st}</p>
+                </div>`
+                  )
+                  .join('')
+              : `
+                <div class="timeline-step">
+                  <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Setores na pista</div>
+                  <p class="muted" style="font-size:13px;margin-top:4px">Divisão oficial de setores ainda não divulgada nas fontes.</p>
+                </div>`
+          }
+
+          <section class="section">
+            <div class="section-head"><h2>Ensaios técnicos</h2></div>
+            <div class="list">
+              ${
+                s.ensaios.length
+                  ? s.ensaios
+                      .map(
+                        (e) => `
+                  <div class="list-row">
+                    <span class="row-title">${formatDateBR(e.data)}, ${e.dia}</span>
+                    <span class="mono accent" style="font-size:13px">${e.horario}</span>
+                  </div>`
+                      )
+                      .join('')
+                  : '<p class="muted" style="font-size:13px;padding:12px 0">Agenda em atualização.</p>'
+              }
+            </div>
+          </section>
+        `;
+        bindSinopse();
+      } else if (tab === 'samba') {
+        const fontesSamba =
+          sambaData?.fontesQuesito?.length
+            ? `<div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${sambaData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
+            : '';
+
+        panel.innerHTML = sambaData?.letra
+          ? `
+            <div class="panel">
+              <p class="muted" style="font-size:13px;margin-bottom:16px">${sambaData.fontesTexto}</p>
+              <pre style="font-family:inherit;white-space:pre-wrap;font-size:15px;line-height:1.75;color:#f4f4f6">${sambaData.letra}</pre>
+              ${fontesSamba}
+            </div>`
+          : `<div class="panel"><p class="muted">Letra oficial do samba-enredo 2027 ainda não adicionada para esta escola.</p></div>`;
+      } else {
+        // Aba Quesitos: Acordeão exclusivo (abre um, fecha o anterior)
+        panel.innerHTML = `
+          <div class="list" id="quesitos-acc">
+            ${s.ordemDestaque
+              .map((qId, idx) => {
+                const qManual = MANUAL_MAP[qId];
+                const qData = s.quesitos[qId];
+                const isOpen = openQuesitoId === qId;
+                const fontesInline =
+                  qData.fontesQuesito && qData.fontesQuesito.length
+                    ? `<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
+                    : '';
+
+                return `
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" data-qacc="${qId}">
+                    <div class="list-row-left">
+                      <span class="q-pos mono ${idx < 3 ? 'q-pos-top' : ''}">${idx + 1}º</span>
+                      <span>${qManual.nome}</span>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px">
+                      ${statusTag(qData.status)}
+                      <span class="muted">${isOpen ? '−' : '+'}</span>
+                    </div>
+                  </button>
+                  ${
+                    isOpen
+                      ? `
+                    <div class="accordion-body">
+                      <div class="panel" style="display:flex;flex-direction:column;gap:14px">
+                        <div class="detail-block">
+                          <h4>Sobre ${qManual.nome} na ${s.nome}</h4>
+                          <p style="color:#e4e6f0">${qData.fontesTexto}</p>
+                          ${fontesInline}
+                        </div>
+                        <div class="detail-block" style="padding-top:12px;border-top:1px solid var(--line)">
+                          <h4>O que observar na pista?</h4>
+                          <p>${qManual.resumo}</p>
+                          <ul style="margin-top:8px">
+                            ${qManual.criterios.map((c) => `<li>${c}</li>`).join('')}
+                          </ul>
+                          <p style="margin-top:10px"><strong>Penalizações:</strong> Leve (${qManual.penalizacoes.leve}) · Média (${qManual.penalizacoes.media}) · Grave (${qManual.penalizacoes.grave})</p>
+                        </div>
+                      </div>
+                    </div>`
+                      : ''
+                  }
+                </div>`;
+              })
+              .join('')}
+          </div>
+        `;
+
+        document.querySelectorAll('[data-qacc]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const clicked = btn.dataset.qacc;
+            openQuesitoId = openQuesitoId === clicked ? null : clicked;
+            drawTab('quesitos');
+          });
+        });
+      }
+    }
+
+    document.querySelectorAll('#school-tabs button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#school-tabs button').forEach((b) => b.classList.toggle('active', b === btn));
+        drawTab(btn.dataset.tab);
+      });
+    });
+
+    drawTab('enredo');
   }
 
   // ==================== PÁGINA DO QUESITO DA ESCOLA ====================
