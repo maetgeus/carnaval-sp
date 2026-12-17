@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Anhembi 2027 | Guia Liga-SP</title>
+    <meta
+      name="description"
+      content="Guia de acompanhamento do Carnaval 2027 de São Paulo (Liga-SP): Grupo Especial, Acesso I e II."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div style="display:flex;align-items:center;gap:10px">
+          <button id="open-drawer" class="icon-btn mobile-only" type="button" aria-label="Abrir menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <a href="#/" class="brand">
+            <span class="brand-mark">27</span>
+            <span class="brand-name">Anhembi <span class="accent">Liga-SP</span></span>
+          </a>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:10px">
+          <nav class="nav-desktop" id="desktop-nav">
+            <a href="#/" data-route="home">Início</a>
+            <a href="#/ensaios" data-route="ensaios">Ensaios</a>
+            <a href="#/desfiles" data-route="desfiles">Desfiles</a>
+            <a href="#/manual" data-route="manual">Manual</a>
+          </nav>
+          <button id="open-search" class="icon-btn" type="button" aria-label="Buscar escola">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menu Lateral (Drawer) -->
+    <div id="drawer-backdrop" class="drawer-backdrop" style="display:none">
+      <aside class="drawer" aria-label="Menu lateral">
+        <div class="drawer-head">
+          <span class="brand-name">Anhembi <span class="accent">Liga-SP</span></span>
+          <button id="close-drawer" class="icon-btn" type="button" aria-label="Fechar menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <nav class="drawer-nav" id="drawer-nav">
+          <a href="#/" data-route="home">Início</a>
+          <a href="#/ensaios" data-route="ensaios">Ensaios Técnicos</a>
+          <a href="#/desfiles" data-route="desfiles">Ordem dos Desfiles</a>
+          <a href="#/manual" data-route="manual">Manual do Julgador 2027</a>
+        </nav>
+      </aside>
+    </div>
+
+    <main class="container main-content" id="app"></main>
+
+    <!-- Bottom Sheet / Modal -->
+    <div id="modal-backdrop" class="modal-backdrop" style="display:none">
+      <div class="modal-box" role="dialog" aria-modal="true">
+        <div class="modal-head">
+          <div id="modal-title"></div>
+          <button id="modal-close" class="icon-btn" type="button" aria-label="Fechar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Anhembi 2027, Liga-SP</span>
+        <span>Atualizado em <strong id="last-updated"></strong></span>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
