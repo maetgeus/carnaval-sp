@@ -387,7 +387,18 @@
       resumoIA: 'Enredo afro de forte apelo rítmico e cromático sob assinatura de Wagner Santos. Acompanhar nos ensaios de 17/01 e 24/01 a resposta da bateria e do canto da comunidade.',
       site: 'https://academicosdotatuape.com.br',
       wiki: 'Acad%C3%AAmicos_do_Tatuap%C3%A9',
-      ordemDestaque: ['bateria', 'harmonia', 'enredo', 'samba-enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'fantasia', 'alegoria', 'comissao-de-frente'],
+      ordemDestaque: ['bateria', 'harmonia', 'samba-enredo', 'enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'fantasia', 'alegoria', 'comissao-de-frente'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Márcio André, Thiago Morganti, Thiago Meiners, Claudio Mattos, Schumacher, Wilson Mineiro, Herval Neto, André Valencio, Vitor Roblanco, Aranha Wilpz, JP Orlow e Rafael Tubino.',
+          letra: `Antes do dia nascer, Zambi estava por lá\nNo ventre da terra, o baobá\nZambiapungo na linha de Kanda\nManicongo o saber de Nganga\nCoração da África\nLivre e guiado por Dikenga\nUm reino de memórias ancestrais\nQue traz a luta pela liberdade\nForja a sua identidade\nDas belezas e riquezas naturais\n\nLegado marcado em cor... Kinshasa\nHerança vestida na alma... Kuba Kaubé\nNa rumba a energia do tambor\nBakongo revela o seu valor\n\nCongo, o teu axé me batizou\nMesma luta, mesma dor... vibra a ancestralidade\nAmor que transcende o sagrado\nNa congada e no reisado, africanidade\nKikongo, em cada preto do meu Tatuapé\nCorre o sangue Ngolo que deixou\nO tempero com mais sabor\nE o atabaque chamou\n\nSão Benedito e Mãe Senhora\nDe Aruanda, Vó Maria e Pai João\nQuem risca a pemba no terreiro de umbanda\nAcredita na escola da emoção\n\nCongo ê, Congo ê, congodiça saravá\nÊ Congo ê... pra canjira começar\nTem batuque na macaia e na mironga\nEu sou Tatuapé... kizomba`,
+          fontesQuesito: [
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+            { nome: 'Letras.mus.br', url: 'https://www.letras.mus.br/' },
+          ],
+        },
+      },
     },
     {
       slug: 'gavioes-da-fiel',
@@ -405,6 +416,17 @@
       site: 'https://gavioes.com.br',
       wiki: 'Gavi%C3%B5es_da_Fiel',
       ordemDestaque: ['harmonia', 'bateria', 'samba-enredo', 'enredo', 'evolucao', 'comissao-de-frente', 'mestre-sala-porta-bandeira', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Grandão, José Rifai, Luciano Costa, Sukata, Fadico, Marcelo Paschoal, JB, Gabriel Lima, Alex Biro Morganti, Oliveira, Neck, Andrezinho, Cláudio Russo, Chico Poeta e Luiz Antônio Simas.',
+          letra: `Abre o terreiro, põe marafo na porteira\nDefuma a casa inteira, que é noite de xirê\nPode acender o candeeiro\nChama baiano, boiadeiro e a falange da Jurema\nAbre a roda, o povo do axé chegou\nNo chão que o galo canta tem morador\nSindorerê! Nessa terra de caboclo\nPreto velho mandingueiro vem benzer esse congá\nSindorerê! Invoca toda marujada\nUm "bando de macumbeiro" vai incorporar\n\nCorre gira! Tranca-Rua, Exu Marabô\nMeia-Noite, Sete Capas e Exu Caveira\nSeu Zé Pilintra já deixou o seu recado:\nÉ melhor andar sozinho do que mal acompanhado\nÉ Mulambo, Rosa Branca, Padilha\nSete Saias, Navalha e Dona Menina\nToda mulher é flor da encruzilhada\nQuero ver "pombogirar" no raiar da madrugada\n\nAs sete linhas vão baixar\nNo Bom Retiro, jacutá\nOxalá, candeia\nAtotô, Saluba ê! Okê arô, Kabecilê!\nOyá, Oxum, Mamãe Sereia...\n\nLá na ponta da espada está minha fé\nGuerreiro de Jorge, sou filho de Ogum\nProtegido do major dos orixás\nHoje vibra o toque do adarrum\nNo axé dos ancestrais\n\nA umbanda clareou, foi mandinga e oração\nCai por terra o inimigo que mexer com Gavião\nÔ saravá! É a casa de Ogum arrastando multidões\nÔ saravá, saravá! Deixa a gira girar que chegou Gaviões`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'imperio-de-casa-verde',
@@ -422,6 +444,17 @@
       site: 'https://imperiodecasaverde.com.br',
       wiki: 'Imp%C3%A9rio_de_Casa_Verde',
       ordemDestaque: ['bateria', 'alegoria', 'fantasia', 'harmonia', 'enredo', 'evolucao', 'samba-enredo', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: André Diniz, Arlindinho, Darlan, Evandro Bocão e Fabiano Sorriso.',
+          letra: `Conta o rio que, nas águas cintilantes,\nA história de uma gente,\nSeu destino, seu amor\nA sinfonia e a margem verdejante,\nNo murmúrio imponente,\nInfinito feito flor,\nQue parece tombar e no mundo se vai,\nNa dança dos temporais... e dos milharais,\nAo florescer do café, no bico do sabiá,\nNo alvorecer do perfume mais ameno,\nAconchega o sereno\nPra noite se levantar\n\nÉ o Império da onça preta linda,\nQue mistério traz essa preta linda,\nAprumada e atraente!\nEncantada feito bruma,\nProtegeu e arrepiou... Jaguariúna,\nProtegeu e arrepiou... Jaguariúna!\n\nSobe poeira, o tropeiro ajeita o gibão\nA lida se alinha nas linhas da estação\nO aperto do casal mais abusado\nEm meio à multidão\nFogueira pra saudar cavalaria\nFé antoniana, caipira cantoria\nSinos conversando com as águas... de Santa Maria\nQuadrilhas sacolejam bandeirinhas\nCerteza que a vida vale a pena!\nO povo explodindo em euforia, delírio na arena\nSonho de menino, memória do peão\nO peito apertado, o brilho no olhar\nVou lutando pra ser campeão\nE alcançar o primeiro lugar (bis)\n\nTem festa no rodeio, cavaco e viola, sanfona, pandeiro,\nBatuqueiro, versador\nA onça e o tigre apaixonados\nÉ bailão imperiano, samba no interior`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'estrela-do-terceiro-milenio',
@@ -438,6 +471,17 @@
       resumoIA: 'A chegada de Paulo Barros concentra a maior expectativa nos quesitos visuais e cênicos (Alegoria e Comissão de Frente), que só serão revelados na noite do desfile (06/02).',
       wiki: 'Estrela_do_Terceiro_Mil%C3%AAnio',
       ordemDestaque: ['alegoria', 'comissao-de-frente', 'fantasia', 'enredo', 'harmonia', 'bateria', 'evolucao', 'samba-enredo', 'mestre-sala-porta-bandeira'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Jorge do Milênio, Rafa Cria, Ayr Júnior, Rapha Moreira, Willian Tadeu, Mário Presidente, André Ricardo, Rubens Gordinho, Rodolfo Minuetto e Rodrigo Minuetto.',
+          letra: `Minha coruja, em teus olhos posso ver\nO impossível se torna real\nEm seu devaneio, o sonho desperta\nE o alerta atravessa o portal\nVem revelar o canto sedutor da falsidade\nE as sombras que confundem a razão\nPra nunca perder a cabeça\nNo labirinto da incerteza\nHá cura pro veneno da ambição\nO abraço ameaça, a vida anuncia\nSem o encanto não existe poesia\n\nAinda há luz, vou resistir,\nA imaginação é genial\nEm asas de sol, eu posso sentir\nE sei que o bem vencerá no final!\n\nMe ensina a caminhar na diferença\nA resistência que protege o amanhã\nPreservar a existência,\nSabedoria é guardiã\nPor isso, pegue um pouco de magia\nMisture à fantasia pra reencantar\nCurar a dor, salvar a humanidade\nRenascer e transformar\n\nÉ incrível voar com você!\nSó quem é Milênio consegue entender\nFantástico, extraordinário é sonhar\nA nossa Estrela vai brilhar!`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'vai-vai',
@@ -511,6 +555,17 @@
       resumoIA: 'Fecha o Grupo Especial no sábado (06/02) com proposta autoral de Nicolas Gonçalves. Ensaios em 10/01 e 23/01 serão chave para validar o canto e o tempo de pista.',
       wiki: 'Acad%C3%AAmicos_do_Tucuruvi',
       ordemDestaque: ['enredo', 'bateria', 'harmonia', 'evolucao', 'samba-enredo', 'fantasia', 'alegoria', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Thiago Meiners, Thiago Morganti, Cláudio Mattos, Sukata, Wilson Mineiro, André Valencio, Ítalo Pires, André Aranha, Serjão Português, Thiago Piccirillo, Don Souza, Daniel e Rafael Tubino.',
+          letra: `Vai começar o Oriki (bis)\nOri o apere o... Ori yeye o\nIlê, vou me banhar na tua luz\nA paz que move a vida em teu ventre\nQue nos acolha, nos proteja na cabaça\nE a tristeza se desfaça, seja fruto e semente\nSe moldou a dinastia Ilê-Ifé iorubá\nContam que o rei Obatalá\nEnfrentou Oduduwá, quanto sangue derramou\nNa floresta os oprimidos resistiram\nOnde a cura foi abrigo, saber e fundamento\nClamora o Orunmilá\nE do búzio de Ifá\nEdan é quem comanda o juramento\n\nÉ culto a Orô, evoca Ajabô, Awô Orixá\nNo roncar do Agbá pra afastar todo mal (bis)\nÉ madrugada, é noite de luar...\nSegredos do antigo ritual\n\nO saber foi o preceito que ficou\nA verdade é luz dourada a clarear\nÉ o equilíbrio desejado que reinou\nBonança pro futuro que virá\nOrayêyê ô, mamãe do ouro é Oxum\nOgunhê ô, senhor do ferro é Ogum\nQue o tridente de Exu faça o caminho alafiar\nPra falange do Orun me abençoar\n\nEsse chão é meu Ayê, o meu samba tem poder\nToda areia, todo céu, todo mar traz minha fé (bis)\nA mensagem de Ògbóni para o mundo entender\nOgbódìrin Tucuruvi... axé!`,
+          fontesQuesito: [
+            { nome: 'Sambarío (Letra Oficial)', url: 'https://www.sambariocarnaval.com/' },
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+          ],
+        },
+      },
     },
     {
       slug: 'tom-maior',
@@ -527,6 +582,17 @@
       resumoIA: 'Desfila em posição nobre no sábado (4ª escola). Acompanhar nos ensaios de 16/01 e 24/01 a resposta da comunidade ao samba e a fluidez de evolução.',
       wiki: 'Tom_Maior',
       ordemDestaque: ['enredo', 'harmonia', 'bateria', 'mestre-sala-porta-bandeira', 'evolucao', 'samba-enredo', 'fantasia', 'alegoria', 'comissao-de-frente'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Turko, Rafa do Cavaco, Silas Augusto, Zé Paulo Sierra, Fábio Souza e Cláudio Russo.',
+          letra: `À mesa, repartindo a união\nSe falta pão, transborda a fome\nMigalhas da nobreza no salão\nÉ o povo quem consome\nSerá que a queda da Bastilha ensinou\nA luta do irmão trabalhador\nQue não perdoa deboche\nMuito mais do que brioche\nA guilhotina fez rolar\nA massa na revolução\nDe grão em grão\nÉ preciso partilhar\n\nÉ na arena onde o circo pega fogo\nDuas partes desse jogo\nAlimento e diversão\nManipulado pelo pão de cada dia\nÉ ilusão, é fantasia\n\nSagrado corpo de Deus\nO pão da vida traduz devoção\nEm cada crença, alcançar\nA fé pra alimentar comunhão\nIdentidade do seu tempo\nTradição que faz história\nDe geração em geração\nPertencimento e afeto\nAlimento predileto da população\n\nOhhh, pão!\nReúne memória, família e sabor\nÔ ô ô\nSomos todos irmãos\nQue na fila do pão\nNunca falte o amor\n\nÉ paixão, razão do meu viver\nVou cantar pro mundo\nTom Maior, amo você`,
+          fontesQuesito: [
+            { nome: 'Letras.mus.br', url: 'https://www.letras.mus.br/' },
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+          ],
+        },
+      },
     },
     {
       slug: 'barroca-zona-sul',
@@ -543,6 +609,16 @@
       resumoIA: 'Tradição de chão forte e bateria competitiva. Os ensaios de 09/01 e 23/01 permitirão avaliar o rendimento musical na pista do Anhembi.',
       wiki: 'Barroca_Zona_Sul',
       ordemDestaque: ['bateria', 'harmonia', 'enredo', 'samba-enredo', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Thiago Meiners, Claudio Mattos, Sukata, Morganti, Fernando Negão, Daniel, Leonardo, Daniel Paixão, Jonathan Tenório, André Braga, Wilson Mineiro, Herval Neto, Daniel Rizzo e Tubino Valencio.',
+          letra: `(Traz folha de palmeira, vem cantar pra Mãe Obá!)\nObá xirê, orò Obá, eléèkó a já òsì (bis)\nA caçadora do povo Nagô chegou\nAlabê bate o tambor...\nPra comandante do meu caminhar\nIncorpora o teu axé\nSenhora da minha fé\nQue jamais vai se curvar\n\nÔôôôôô...\nNão teme quebranto, guerreira mulher\nQuem enfrenta não fica de pé\nQuando a luta se mostra leal\nFúria que atravessa a corredeira\nNa magia feiticeira, feminina e ancestral\n\nMãe Iyami Agbá! Mãe Iyami Agbá!\nErgue a espada e a liberdade\nEis o amor que Xangô despertou\nNa rainha de Elekô, calmaria pra tempestade\n\nSenhora do metal avermelhado\nA lealdade que insiste em ficar\nNa desilusão desse palácio\nSer forte é saber continuar\nObá Iê! Revolução em forma de mulher\nIê Obá... É correnteza sempre a desaguar\nDas águas que abençoam o meu samba\nRenasce da lama\nE todo dia é quarta-feira pra cantar!\n\nObá Iê, Mamãe! Barroca é teu congá\nEm noite de xirê... É tempo de Alafiá\nQue toda preta seja dona dos ofás\nBato cabeça à General das Yabás`,
+          fontesQuesito: [
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'camisa-verde-e-branco',
@@ -559,6 +635,17 @@
       resumoIA: 'Fecha a sexta-feira (05/02) com assinatura de Marcus Ferreira. Observar nos ensaios de 16/01 e 22/01 a disciplina de cronômetro e o vigor da Harmonia.',
       wiki: 'Camisa_Verde_e_Branco',
       ordemDestaque: ['enredo', 'harmonia', 'bateria', 'samba-enredo', 'evolucao', 'fantasia', 'alegoria', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Claudio Russo, Turko, Rafa do Cavaco, Silas Augusto, Zé Paulo Sierra, Fabio Souza, Luis Jorge, Dr. Élio e Bruno Giannelli.',
+          letra: `Auê, Tupyndorama!\nGanhou fama pelos mares\nDe sabores e falares: cara roxa e apará\nTestemunharam esse tal descobrimento\nPapagaio pelo vento, falatório se expandiu\nO rei mandou até fazer um benzimento\nCertidão de nascimento\nDescreveu o voo da Terra Brazil\n\nMas entre asas e penas coloridas\nO Jurueba encontrou o Acarau\nNeste recanto que encantos mil abriga\nA flor mais linda fascinou Caramuru\n\nÊh, êh, Chauá!\nAnakã foi apressado\nÊh! Êh! Chauá!\nGanhou asas pra voar (bis)\n\nO fofoqueiro abre o bico e sai da toca\nCurumim a mata invoca\nPro seu canto ecoar\nLevaram aos montes, parece bravata\nEmbasbacado viu Maurício de Nassau\nSerá que o demônio habita a mata?\nPapagaio de pirata ou arcanjo tropical?\n\nMacunaíma, vai, meu louro, dá o pé!\nPapagaiando, ele tem ginga do Zé\nMalandreando, a Barra Funda vem\nE a Furiosa não tem pena de ninguém (bis)\n\nNo alvorecer do Verde Eldorado\nTão lindo cenário, ajuruetê... (bis)\nEu sou Camisa por onde for\nCarrego no Trevo o meu grande amor`,
+          fontesQuesito: [
+            { nome: 'Sambarío (Letra Oficial)', url: 'https://www.sambariocarnaval.com/' },
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+          ],
+        },
+      },
     },
     {
       slug: 'colorado-do-bras',
@@ -575,6 +662,17 @@
       resumoIA: 'Enredo leve, bem-humorado e de comunicação direta. Ensaios técnicos em 09/01 e 24/01 mostrarão a aderência do samba na pista.',
       wiki: 'Colorado_do_Br%C3%A1s',
       ordemDestaque: ['enredo', 'samba-enredo', 'harmonia', 'bateria', 'evolucao', 'comissao-de-frente', 'mestre-sala-porta-bandeira', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Henrique do HC, Abraão Santos, André Mattos, Marcus Lopes, Hyder Oliveira, Léo Augusto, Anderson Monks e Roberto Holanda.',
+          letra: `Eu quero ver a terra seca tremer\nÉ Ojuara cabra macho pra valer\nNo arrudeio aperreado vem o Brás\nA Colorado espanta até o Satanás\n\nVem ponteando a viola\n"Homi" fagueiro, malandragem de cordel\nNo chão rachado ele caminha, o casco engrossa\nO viajeiro do sertão fez "mundaréu"\nNo seu cangote a serpente deu o nó\nUma bodega parecia xilindró\nChega dia quando a peste "arriégua"\nPega a trouxa e passa a régua\nRumo a São Saruê...\nO "preto véio" na fumaça do cachimbo\n"Oh mizifio", mil pelejas pra vencer\n\nO cão tinhoso arrepiou o espinhaço\nQuando viu o caboclo brabo, violeiro que contou\n"Aguniado"... "esbugaiou" os "zóio" da onça\nExpulsou "inté" a sombra e o cangaço encantou\n\nXodó danado nas veredas, um chamego\nLhe deu um cheiro a linda flor do cabaré\nEm cada gole manifesta poesia\n"Destila" valentia ante tudo o que vier\nO cavaleiro que se topa com a morte\nNão tem revólver, é na base do facão\nNo paraíso sertanejo não há fome\nSagrada seja Canaã do meu sertão\n\nEu quero ver a terra seca tremer\nÉ Ojuara cabra macho pra valer\nNo arrudeio aperreado vem o Brás\nA Colorado espanta até o Satanás`,
+          fontesQuesito: [
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+            { nome: 'Letras.mus.br', url: 'https://www.letras.mus.br/' },
+          ],
+        },
+      },
     },
     {
       slug: 'mocidade-unida-da-mooca',
@@ -586,11 +684,22 @@
       dataDesfile: '05/02/2027 (Sexta)',
       ordem: 6,
       enredo: 'Modupé, Cardeais!',
-      explicacaoEnredo: 'Um agradecimento ancestral ("Modupé") aos quatro pontos cardeais, celebrando as direções, os ventos e os caminhos da humanidade.',
+      explicacaoEnredo: 'Um agradecimento ("Modupé") aos grandes Cardeais e baluartes que fundaram o samba paulistano, celebrando Pé Rachado, Carlão do Peruche, Inocêncio Tobias, Seu Nenê, Madrinha Eunice, a Praça da Sé e o Largo da Banana.',
       sinopseOficial: { divulgada: false },
       resumoIA: 'Escola reconhecida pela organização de chão. Ensaios em 17/01 e 23/01 serão o termômetro de Evolução e Harmonia para o Especial.',
       wiki: 'Mocidade_Unida_da_Mooca',
-      ordemDestaque: ['evolucao', 'harmonia', 'bateria', 'enredo', 'samba-enredo', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      ordemDestaque: ['evolucao', 'harmonia', 'samba-enredo', 'bateria', 'enredo', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Aquiles da Vila, Gui Cruz, Lucas Donato, Fabiano Sorriso, Santaninha, Vitor Gabriel, Mateus Pranto, Willian Tadeu, Rubens Gordinho e Biel.',
+          letra: `Do Orun, a herança africana\nQuilombola paulistana\nVestindo a fina flor da malandragem\nProvou que o samba não é vadiagem\nNos terreiros de café\n"Nêga" cantava, espalhava a sua fé... (Axé!!)\nAté raiar o dia\n"Nêgo" tocava na zabumba e o boi gemia\n\nOh, tumba! Moleque tumba!\nEu vi, na Praça da Sé\nRoda de partido alto\nValente cair de pé\nBatucada de engraxate\nPandeiro e cuíca\nE no Largo da Banana\nMalandro jogar tiririca. (Tem que respeitar!)\n\nSou negritude nos cordões\nFiz do cortiço meus salões\nA burguesia se rendeu\nE o samba sobreviveu (E nunca vai morrer!)\nSe a Pauliceia tem memória\n"Resgatem os antigos carnavais"\nÉ preta a cor da nossa história\nModupé aos Cardeais!\n\nGira, ê Matamba! Ê Manaundê!\nVai buscar Pé Rachado\nCarlão, Inocêncio e Nenê\nOyá Matamba!\nLevanta poeira do chão\nTraz Madrinha Eunice... ôô...\nPra benzer meu pavilhão!\n\nOgã, mete a mão no tambor\nPra mostrar o valor dessa gente bamba!\nVem ver a cidade cantar\nQuem plantou a semente do samba!\nOgã, Ogã...\nMete a mão no tambor\nPra mostrar o valor da escola de samba\nVem ver o Anhembi balançar\nPra coroar essa gente bamba!`,
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'perola-negra',
@@ -607,6 +716,17 @@
       resumoIA: 'Abre oficialmente o Grupo Especial na sexta (05/02) com um tema de forte empatia. Acompanhar o ensaio técnico de 17/01 no Anhembi.',
       wiki: 'P%C3%A9rola_Negra_(escola_de_samba)',
       ordemDestaque: ['samba-enredo', 'harmonia', 'enredo', 'bateria', 'evolucao', 'mestre-sala-porta-bandeira', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Lucas Donato, Aquiles da Vila, Fabiano Sorriso, Marcos Vinícius, Mateus Pranto, Salgado Luz, Fábio Gonçalves, Leandro Flecha, Cabide, Wagner Forte e Chico Maia.',
+          letra: `Ô partideiro, hoje vou improvisar...\nÔ partideiro, samba aqui, samba ali, samba lá!\nÉ, sem vacilar...\nSou Jovelina, da pele preta\n"Quando ouço um banjo bem tocado"\n"Com meus amigos chegados"\nDá vontade de cantar\n\nA vida me ensinou não me render\nBati de frente pra sobreviver\nEm becos e vielas, desci a favela\nE resisti\nO lará, gira baiana\nBrilha a coroa Imperiana\n\nEu vou me banhar de axé\n"Pensou me amarrar, marcou bobeira"\nDe corpo fechado, jamais me curvei\nE pra Xangô me dediquei (É...)\n\nE assim...\nFui à Feirinha da Pavuna ser feliz\nSó assim...\nViver do jeito que eu sempre quis\nVejo a minha pretinha contente e faceira\nHonrando o legado de ser partideira\nÀ luz do repente, pra ganhar o pão\nEsse é o meu recado pra todo sambista\nNão sou diamante, nem mesmo rubi\nSou joia rara, a Pérola Negra passou por aqui\n\nAbre a roda, manda a tristeza embora\nDeixa comigo, meu samba é de romper aurora\nE na Vila Madalena, firmei ponto no terreiro\n"Quem jogou pra mim, não pegou, caiu primeiro"\n"Quem jogou pra mim, não pegou, caiu primeiro"`,
+          fontesQuesito: [
+            { nome: 'Letras.mus.br', url: 'https://www.letras.mus.br/' },
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+          ],
+        },
+      },
     },
 
     // ==================== ACESSO I (8) ====================
