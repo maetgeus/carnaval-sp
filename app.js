@@ -659,15 +659,53 @@
       <section class="section">
         <div class="panel">
           <div class="detail-block">
-            <h4>O que as fontes dizem sobre a ${s.nome}</h4>
+            <h4>O que as fontes dizem sobre ${qManual.nome} na ${s.nome}</h4>
             <p style="font-size:15px;color:#e4e6f0">${qData.fontesTexto}</p>
           </div>
+          ${
+            qData.blocos && qData.blocos.length
+              ? qData.blocos
+                  .map(
+                    (b) => `
+                <div class="detail-block" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
+                  <h4>${b.titulo}</h4>
+                  <ul style="font-size:14px;color:#d4d6e0;gap:8px">
+                    ${b.itens.map((it) => `<li>${it}</li>`).join('')}
+                  </ul>
+                </div>`
+                  )
+                  .join('')
+              : ''
+          }
+          ${
+            qData.letra
+              ? `
+            <div class="detail-block" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
+              <h4>Letra oficial do samba-enredo 2027</h4>
+              <pre style="font-family:inherit;white-space:pre-wrap;font-size:14px;line-height:1.65;color:#e4e6f0;margin-top:8px">${qData.letra}</pre>
+            </div>`
+              : ''
+          }
           <div class="detail-block" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
             <h4>O que observar na pista</h4>
             <p style="font-size:14px;color:#d4d6e0">${qData.motivoDestaque}</p>
           </div>
         </div>
       </section>
+
+      ${
+        qData.fontesQuesito && qData.fontesQuesito.length
+          ? `
+        <section class="section">
+          <div class="section-head">
+            <h2>Fontes específicas deste quesito</h2>
+          </div>
+          <div class="chips">
+            ${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="chip active">${f.nome} ↗</a>`).join('')}
+          </div>
+        </section>`
+          : ''
+      }
 
       ${
         qData.fotos && qData.fotos.length

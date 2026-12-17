@@ -275,30 +275,62 @@
       wiki: 'Mocidade_Alegre',
       ordemDestaque: ['bateria', 'harmonia', 'enredo', 'mestre-sala-porta-bandeira', 'evolucao', 'samba-enredo', 'comissao-de-frente', 'fantasia', 'alegoria'],
       quesitosDados: {
-        bateria: {
-          status: 'fontes',
-          fontesTexto: 'Comandada por Mestre Sombra à frente da bateria "Ritmo Puro", uma das mais longevas e regulares de São Paulo.',
-          motivoDestaque: 'Pela continuidade da direção de bateria e histórico recente no Anhembi, tende a ser um dos pilares da escola. Nos ensaios técnicos (09/01 e 23/01), observe a entrada/saída do recuo e as bossas desenhadas para o andamento nordestino.',
-        },
-        harmonia: {
-          status: 'ensaio',
-          fontesTexto: 'Carro de som liderado pelo intérprete oficial Igor Sorriso. Comunidade historicamente reconhecida pelo canto forte.',
-          motivoDestaque: 'A combinação entre Igor Sorriso e o canto das alas de comunidade costuma sustentar o quesito. Os ensaios técnicos vão confirmar o equilíbrio sonoro nas alas de fundo.',
-        },
         enredo: {
           status: 'fontes',
-          fontesTexto: 'Assinado pelo carnavalesco Caio Araújo em parceria com o enredista Leonardo Antan, com apresentação e fio narrativo divulgados no site oficial.',
-          motivoDestaque: 'Narrativa linear (odisseia no mar → tentação → salvação sob o manto armorial) facilita a leitura dos setores pelos jurados, critério central do Manual.',
+          fontesTexto: 'Assinado pelo carnavalesco Caio Araújo em parceria com o enredista Leonardo Antan. Aposta de forma inédita na trajetória da Mocidade Alegre no imaginário nordestino, na literatura de cordel, na estética armorial (Ariano Suassuna e Antônio Nóbrega) e nas manifestações populares ligadas ao mar (fandango, marujada e chegança).',
+          blocos: [
+            {
+              titulo: 'Estrutura narrativa (5 blocos do desfile)',
+              itens: [
+                '1. A Partida e o Céu de Cordel: introduz a contação de histórias unindo o firmamento estrelado em cordel ao início da viagem da Nau Catarineta.',
+                '2. O Oceano de Tormentas e a Provação: retrata os sete anos e um dia à deriva, a fome extrema e o desespero no convés.',
+                '3. O Confronto com o Tinhoso: setor de maior carga dramática, focado no embate com o diabo (o gajeiro virado no cão) e o grito de fé ("Vade retro, Satanás!").',
+                '4. A Redenção sob o Manto Sagrado: a virada espiritual com a luz e proteção de Nossa Senhora da Guia conduzindo a nau em segurança.',
+                '5. O Cais da Festa e a Cultura Popular: desembarque festivo celebrando autos populares, estética armorial, fandango, marujada e chegança.',
+              ],
+            },
+          ],
+          motivoDestaque: 'Narrativa linear e popular (odisseia, tentação, salvação e festa), o que favorece diretamente o critério de clareza e encadeamento lógico exigido pelo Manual do Julgador.',
+          fontesQuesito: [
+            { nome: 'Site Oficial Mocidade Alegre (Sinopse)', url: 'https://www.mocidadealegre.com.br/' },
+            { nome: 'Carnavalesco (Matéria do Enredo)', url: 'https://www.carnavalesco.com.br/' },
+            { nome: 'SRzd Carnaval SP', url: 'https://www.srzd.com/carnaval/sao-paulo/' },
+          ],
+        },
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Gui Cruz, Nikimba, Imperial, Rodrigo Minuetto, Rodolfo Minuetto, Portuga, Ratinho, Darlan, Reinaldo, Luciano, Rapha Moreira, Ayr Júnior, Mala, Fal, Rafa Cria, Jorge Diego, Mario Presida, Marçal, Thiaguinho, Willian Tadeu e Vitor Gabriel. Intérprete oficial: Igor Sorriso.',
+          letra: `Se acomode, que agora eu vou contar\nUma história de bravura pelo mar\nUm lindo céu, cordel de estrelas a guiar\nNum oceano de tormentas\nNa Catarineta, foi preciso navegar\nPor sete anos e um dia\nFome doía, aperreava\nO marinheiro veio sobre as velas\nAvistou as terras, pura tentação\nE no convés, tanto desespero\nEra o gajeiro virado no cão\n\n(Mas eu digo que sai)\nSai pra lá! Se tu queres minha alma, não levarás!\nO capitão deu de cara com o Tinhoso\nFoi aquele alvoroço... Vade Retro Satanás!!\n(Sai, sai, sai, sai)\n\nNossa Senhora da Guia\nSeu manto alumia\nE ampara essa gente\nClareia a redenção\nDe um anjo, a proteção\nA flutuar... pra encontrar...\nUm novo cais, desembarcar\nE a história se fez poesia\nDe gente arretada que faz cantoria:\n\nCanta forte marinheiro, não deixa o barco virar\nDança meu povo festeiro, na chegança à beira-mar\nA maré me levou... marejou\nSeu olhar, na areia, me encontrou\nSó por você, cruzei mares de saudade\nMeu porto seguro é a minha Mocidade`,
+          motivoDestaque: 'Letra narrativa fiel aos 5 blocos do enredo, com refrão do meio explosivo ("Vade Retro Satanás!!") e refrão principal melódico de forte adesão de arquibancada.',
+          fontesQuesito: [
+            { nome: 'Sambarío (Letra Oficial)', url: 'https://www.sambariocarnaval.com/' },
+            { nome: 'SRzd (Samba Campeão 2027)', url: 'https://www.srzd.com/carnaval/sao-paulo/' },
+          ],
+        },
+        bateria: {
+          status: 'fontes',
+          fontesTexto: 'Mestre Sombra segue no comando da bateria "Ritmo Puro" para o Carnaval 2027, mantendo uma das direções musicais mais longevas e regulares da Liga-SP.',
+          motivoDestaque: 'Pela continuidade de Mestre Sombra e da Ritmo Puro, a bateria é um dos pilares da escola. Nos ensaios técnicos (09/01 e 23/01), observe a entrada/saída do recuo e as bossas para a cadência nordestina do samba.',
+          fontesQuesito: [
+            { nome: 'Liga-SP Oficial', url: 'https://ligasp.com.br' },
+            { nome: 'Carnavalesco (Equipe 2027)', url: 'https://www.carnavalesco.com.br/' },
+          ],
         },
         'mestre-sala-porta-bandeira': {
           status: 'fontes',
-          fontesTexto: 'Primeiro casal formado por Emerson Ramires e Graci Araújo.',
-          motivoDestaque: 'Casal experiente na pista do Anhembi. Nos ensaios técnicos, observar a adaptação dos giros ao vento da avenida e o tempo de apresentação nas cabines.',
+          fontesTexto: 'Primeiro casal formado por Emerson Ramires (que retornou ao posto principal) e Graci Araújo conduzindo o pavilhão vermelho e verde em 2027.',
+          motivoDestaque: 'Retorno de Emerson Ramires ao lado de Graci Araújo reforça o quesito. Nos ensaios técnicos, observar o entrosamento dos giros contra o vento do Anhembi e o tempo de apresentação nas cabines.',
+          fontesQuesito: [
+            { nome: 'Carnavalesco (1º Casal 2027)', url: 'https://www.carnavalesco.com.br/' },
+          ],
         },
         'comissao-de-frente': {
-          status: 'desfile',
-          fontesTexto: 'Coreografada por Jhean Allex. Coreografia e figurino oficiais mantidos em sigilo até o desfile.',
-          motivoDestaque: 'A estética armorial e a narrativa da Nau Catarineta oferecem material cênico rico para Jhean Allex, mas a avaliação real só acontece na noite de 06/02.',
+          status: 'fontes',
+          fontesTexto: 'Coreografada por Jhean Allex. Coreografia, elenco e figurinos oficiais são mantidos em sigilo até o desfile de 06/02.',
+          motivoDestaque: 'A estética armorial e o embate entre o sagrado e o profano na Nau Catarineta dão material teatral forte para Jhean Allex.',
+          fontesQuesito: [
+            { nome: 'Carnavalesco (Equipe 2027)', url: 'https://www.carnavalesco.com.br/' },
+          ],
         },
       },
     },
@@ -312,17 +344,31 @@
       dataDesfile: '05/02/2027 (Sexta)',
       ordem: 4,
       enredo: 'Sob As Bençãos de Xangô a Coroação do Príncipe Reinaldo',
-      explicacaoEnredo: 'Celebra a ancestralidade, a justiça e a realeza sob o axé de Xangô, exaltando a coroação simbólica do Príncipe Reinaldo.',
+      explicacaoEnredo: 'Homenageia Reinaldo Gonçalves Zacaria (1954-2019), o Príncipe do Pagode, mesclando sua trajetória musical no samba de raiz e romântico com a ancestralidade e a proteção de Xangô.',
       sinopseOficial: { divulgada: false },
       resumoIA: 'A presença de Jorge Freitas coloca atenção especial nos quesitos plásticos no dia do desfile (Alegoria e Fantasia). Antes disso, os ensaios técnicos de 17/01 e 24/01 servirão para medir Harmonia e Evolução.',
       site: 'https://escoladesambadragoes.com.br',
       wiki: 'Drag%C3%B5es_da_Real',
-      ordemDestaque: ['enredo', 'alegoria', 'fantasia', 'harmonia', 'bateria', 'evolucao', 'samba-enredo', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
+      ordemDestaque: ['enredo', 'samba-enredo', 'alegoria', 'fantasia', 'harmonia', 'bateria', 'evolucao', 'comissao-de-frente', 'mestre-sala-porta-bandeira'],
       quesitosDados: {
-        alegoria: {
-          status: 'desfile',
-          fontesTexto: 'Projeto conduzido pelo carnavalesco Jorge Freitas. Carros alegóricos não são divulgados antes do desfile.',
-          motivoDestaque: 'Jorge Freitas tem histórico marcante em plasticidade e acabamento no Anhembi; será um dos pontos mais aguardados na sexta-feira (05/02).',
+        enredo: {
+          status: 'fontes',
+          fontesTexto: 'Projeto assinado por Jorge Freitas em tributo a Reinaldo Gonçalves Zacaria (1954-2019), o Príncipe do Pagode, celebrando seus trajes de terno e chapéu, sua voz marcante e sua ligação espiritual com Xangô.',
+          motivoDestaque: 'Homenagem biográfica a um ícone do samba paulistano gera identificação imediata com o público e facilita a leitura dos setores no Anhembi.',
+          fontesQuesito: [
+            { nome: 'CNN Brasil (Enredos SP 2027)', url: 'https://www.cnnbrasil.com.br/' },
+            { nome: 'Liga-SP Oficial', url: 'https://ligasp.com.br' },
+          ],
+        },
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Compositores: Pedroca, Chanel Rigolon, Ailson Picanço, Daniel e Wagner Forte. Intérprete oficial: Emerson Dias.',
+          letra: `Vem que o samba começou agora\nBatucada que vem lá de Angola\nNo balanço do trem, eu vou viajar (oi)\nAbre a roda, Dragões mandou me chamar!\n\nAxé, Odoyá!\nLave toda a avenida\nMinha escola vai passar na Barra Funda\nGuiei meu destino, clareia...\nSanta Luzia, meu caminho em noite de lua cheia\nPedi ao céu e me fiz sonhador\nEnvolvido no batuque de terreiro\nDefumo, erva de cheiro, pra saudar meu protetor\nSou de arerê, boto pra quebrar\nIsso é escola de samba, quero ver sambar!\nSou de arerê, pode acreditar\nEcoou o tambor no ilê de Orixá!\n\nRemexe no balaio da morena\nDeusa pequena, na linda Itapuã\nUm retrato cantado da vida\nÉ festa de bamba até de manhã\nAcendi vela ao grande rei nagô\nKaô... kaô... Kabecilê, Xangô!\n\nMais um verso em forma de amor\nEncontrei o meu lugar:\nSão Paulo me fez príncipe no palco\nPrazer, me chamo Reinaldo!\nVoltei pra cantar de novo,\nCoroado nos braços do povo`,
+          motivoDestaque: 'Letra emocionante que amarra a fé em Xangô aos clássicos e à história de Reinaldo em São Paulo, cantada por Emerson Dias.',
+          fontesQuesito: [
+            { nome: 'Liga-SP (Samba 2027)', url: 'https://ligasp.com.br' },
+            { nome: 'Site Oficial Dragões da Real', url: 'https://escoladesambadragoes.com.br' },
+          ],
         },
       },
     },
@@ -678,20 +724,20 @@
     const quesitos = {};
     MANUAL_2027.forEach((q) => {
       const custom = (s.quesitosDados && s.quesitosDados[q.id]) || {};
-      const status = custom.status || q.visibilidadePadrao;
+      const status = custom.status || 'sem-fontes';
       let fontesTexto = custom.fontesTexto;
       if (!fontesTexto) {
         if (q.id === 'enredo') {
-          fontesTexto = `Enredo "${s.enredo}" conduzido por ${s.carnavalesco}. ${s.sinopseOficial?.divulgada ? 'Sinopse oficial divulgada pela escola.' : 'Sinopse oficial ainda não divulgada nas fontes monitoradas.'}`;
-        } else if (status === 'desfile') {
-          fontesTexto = 'Nenhuma foto ou material oficial divulgado até o momento nas fontes monitoradas. Este quesito só pode ser avaliado integralmente na noite do desfile.';
+          fontesTexto = `Enredo: "${s.enredo}" (${s.carnavalesco}). ${s.explicacaoEnredo}`;
+        } else if (q.visibilidadePadrao === 'desfile') {
+          fontesTexto = 'Nenhuma divulgação específica deste quesito foi encontrada nas fontes monitoradas até o momento. Este quesito só pode ser avaliado integralmente na noite do desfile.';
         } else {
-          fontesTexto = 'Ainda sem registros de ensaio técnico no Anhembi para 2027. As informações serão atualizadas conforme a escola passar pela pista.';
+          fontesTexto = 'Ainda sem registros específicos deste quesito para 2027 nas fontes monitoradas. Será atualizado conforme a escola divulgar material ou passar pelos ensaios técnicos.';
         }
       }
       const motivoDestaque =
         custom.motivoDestaque ||
-        (status === 'desfile'
+        (q.visibilidadePadrao === 'desfile'
           ? `Na noite do desfile (${s.dataDesfile}), observe: ${q.criterios[0].toLowerCase()} e ${q.criterios[1].toLowerCase()}.`
           : `Nos ensaios técnicos, foco em: ${q.focoEnsaio}`);
 
@@ -700,6 +746,9 @@
         status,
         fontesTexto,
         motivoDestaque,
+        blocos: custom.blocos || [],
+        letra: custom.letra || '',
+        fontesQuesito: custom.fontesQuesito || [],
         fotos: custom.fotos || [],
       };
     });
