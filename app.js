@@ -526,10 +526,6 @@
     const enredoData = s.quesitos['enredo'];
     const setores = enredoData?.blocos?.[0]?.itens || [];
 
-    const sinopseAction = s.sinopseOficial?.divulgada
-      ? `<button type="button" id="open-sinopse" class="btn btn-accent" style="margin-top:12px">Ler sinopse oficial</button>`
-      : `<p class="muted" style="font-size:13px;margin-top:10px">Sinopse oficial não divulgada.</p>`;
-
     appEl.innerHTML = `
       <a href="#/desfiles" class="muted" style="font-size:13px">‹ Desfiles</a>
 
@@ -554,26 +550,7 @@
 
     const panel = document.getElementById('school-tab-panel');
     let openQuesitoId = null;
-
-    function bindSinopse() {
-      const sinopseBtn = document.getElementById('open-sinopse');
-      if (sinopseBtn) {
-        sinopseBtn.addEventListener('click', () => {
-          const sin = s.sinopseOficial;
-          openModal(
-            `<div><span class="muted" style="font-size:12px">Sinopse oficial</span><h3>${s.nome}</h3></div>`,
-            `
-              <p class="accent" style="font-weight:600">${s.enredo}</p>
-              <div class="detail-block">
-                <h4>Tópicos divulgados pela escola</h4>
-                <ul>${sin.topicos.map((t) => `<li>${t}</li>`).join('')}</ul>
-              </div>
-              <a href="${sin.url}" target="_blank" rel="noreferrer" class="btn btn-accent">Abrir fonte oficial (${sin.fonteNome}) ↗</a>
-            `
-          );
-        });
-      }
-    }
+    let sinopseExpanded = false;
 
     function drawTab(tab) {
       if (tab === 'enredo') {
@@ -582,12 +559,34 @@
             ? `<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${enredoData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
             : '';
 
+        const sinopseInline = s.sinopseOficial?.divulgada
+          ? `
+            <div style="margin-top:12px">
+              <button type="button" id="toggle-sinopse" class="link-subtle" style="background:none;border:none;padding:0;cursor:pointer;font-family:inherit">
+                ${sinopseExpanded ? 'Recolher sinopse ▴' : 'Ler mais (sinopse oficial) ▾'}
+              </button>
+              ${
+                sinopseExpanded
+                  ? `
+                <div class="panel" style="margin-top:10px">
+                  <ul style="padding-left:18px;font-size:14px;color:#d4d6e0;display:flex;flex-direction:column;gap:8px">
+                    ${s.sinopseOficial.topicos.map((t) => `<li>${t}</li>`).join('')}
+                  </ul>
+                  <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)">
+                    <a href="${s.sinopseOficial.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">Ler na fonte (${s.sinopseOficial.fonteNome}) ↗</a>
+                  </div>
+                </div>`
+                  : ''
+              }
+            </div>`
+          : `<p class="muted" style="font-size:13px;margin-top:10px">Sinopse oficial não divulgada.</p>`;
+
         panel.innerHTML = `
           <div class="timeline-step">
             <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Enredo 2027 · ${s.carnavalesco}</div>
             <strong class="accent" style="font-size:17px;display:block;margin-top:4px">${s.enredo}</strong>
             <p style="font-size:14px;color:#d4d6e0;margin-top:8px">${s.explicacaoEnredo}</p>
-            ${sinopseAction}
+            ${sinopseInline}
             ${fontesEnredo}
           </div>
           ${
@@ -627,7 +626,14 @@
             </div>
           </section>
         `;
-        bindSinopse();
+
+        const toggleBtn = document.getElementById('toggle-sinopse');
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', () => {
+            sinopseExpanded = !sinopseExpanded;
+            drawTab('enredo');
+          });
+        }
       } else if (tab === 'samba') {
         const fontesSamba =
           sambaData?.fontesQuesito?.length

@@ -496,8 +496,8 @@
       explicacaoEnredo: 'Homenageia Dorival Caymmi, Carybé e Jorge Amado (os três Obás de Xangô do Ilê Axé Opô Afonjá) e as grandes matriarcas do candomblé baiano, conectando Salvador ao Quilombo Urbano do Bixiga.',
       sinopseOficial: {
         divulgada: true,
-        fonteNome: 'Mundo Negro / Vai-Vai Oficial',
-        url: 'https://vaivai.com.br',
+        fonteNome: 'Mundo Negro (Sinopse e Setores)',
+        url: 'https://www.google.com/search?q=site:mundonegro.inf.br+Vai-Vai+2027+3+Obas+de+Xango',
         topicos: [
           'Os 3 Obás de Xangô: Dorival Caymmi (música), Carybé (artes plásticas) e Jorge Amado (literatura), guardiões espirituais no terreiro Ilê Axé Opô Afonjá.',
           'As Matriarcas do Candomblé: destaque para Mãe Aninha (fundadora do terreiro), Mãe Senhora, Mãe Stella de Oxóssi e Mãe Menininha do Gantois.',
@@ -524,9 +524,8 @@
             },
           ],
           fontesQuesito: [
-            { nome: 'Mundo Negro (Sinopse e Setores)', url: 'https://mundonegro.inf.br/' },
-            { nome: 'Vai-Vai Oficial', url: 'https://vaivai.com.br' },
-            { nome: 'SRzd Carnaval SP', url: 'https://www.srzd.com/carnaval/sao-paulo/' },
+            { nome: 'Mundo Negro (Matéria da Sinopse)', url: 'https://www.google.com/search?q=site:mundonegro.inf.br+Vai-Vai+2027+3+Obas+de+Xango' },
+            { nome: 'SRzd (Enredo Vai-Vai 2027)', url: 'https://www.google.com/search?q=site:srzd.com+Vai-Vai+2027+3+Obas+de+Xango' },
           ],
         },
         'samba-enredo': {
@@ -534,8 +533,8 @@
           fontesTexto: 'Samba campeão de 2027 composto por Naio Denay, Francis Gabriel, Anderson Neguinho e Danilo Alves.',
           letra: `Obá kaô, kabecilê!\nMeu pavilhão tem axé, brilha coroa de rei\nQuilombo Saracura, fogo de Xangô\nBelavistano de fé, baianidade nagô\nAlô Bahia de São Salvador! (bis)\n\nAlafiou!... Realezas nas águas do tempo\nO mar de dendê guardou\nResistência pro renascimento\nCéu trovejou, Edun-ará\nSenhoras mãos assentaram neste chão\nO reino de Oyó criou raiz\nDestino traçado no mar que se abriu\nObás coroados, a consagração\nOxe! Justiça é lei\nNa arte, sagrada missão\n\nÔ ora yê yê ô, odoya Yemanjá\nVai o jangadeiro no balanço desse mar\nMorena Marina do arauto cantador\nMestre cancioneiro, alujá do meu tambor (bis)\n\nUm pincel de luz retratando tradições\nCores e paixões, ritos de magia\nEncarnado verbo amado é milagre em poesia\nQuem provou cravo e canela viu que tem sabor\nQuem sobe a ladeira do Pelô\nTem a mais bela vista do lugar pra sambar\n\nO meu Vai-Vai é coração, amor e paz\nReligião, é algo mais, razão do meu viver\n(Eu sou Bixiga até morrer)`,
           fontesQuesito: [
-            { nome: 'Letras.mus.br (Letra Oficial)', url: 'https://www.letras.mus.br/' },
-            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+            { nome: 'YouTube (Samba Oficial Vai-Vai 2027)', url: 'https://www.youtube.com/results?search_query=Vai-Vai+samba+enredo+2027+3+Obas+de+Xango' },
+            { nome: 'Letras.mus.br (Letra Oficial)', url: 'https://www.google.com/search?q=site:letras.mus.br+Vai-Vai+2027+3+Obas+de+Xango' },
           ],
         },
       },
