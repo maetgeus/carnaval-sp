@@ -638,7 +638,15 @@
     }
 
     const qData = s.quesitos[qId];
-    const pos = s.ordemDestaque.indexOf(qId) + 1;
+
+    const fontesInlineHTML =
+      qData.fontesQuesito && qData.fontesQuesito.length
+        ? `
+          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>
+            ${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}
+          </div>`
+        : '';
 
     appEl.innerHTML = `
       <a href="#/escola/${s.slug}" class="muted" style="font-size:13px">‹ ${s.nome}</a>
@@ -646,13 +654,8 @@
       <div style="display:flex;align-items:center;gap:14px;margin-top:16px">
         ${flagHTML(s)}
         <div style="min-width:0">
-          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-            <span class="tag tag-accent">${pos}º provável destaque</span>
-            <span class="tag">Módulo ${qManual.modulo === 'musica' ? 'Música' : 'Visual'}</span>
-            ${statusTag(qData.status)}
-          </div>
-          <h1 class="page-title" style="margin-top:4px">${qManual.nome}</h1>
-          <p class="muted" style="font-size:13px">${s.nome}, ${GROUPS[s.grupo].nome}</p>
+          <h1 class="page-title">${qManual.nome}</h1>
+          <p class="muted" style="font-size:13px">${s.nome}, ${GROUPS[s.grupo].nome} · Módulo ${qManual.modulo === 'musica' ? 'Música' : 'Visual'}</p>
         </div>
       </div>
 
@@ -686,26 +689,9 @@
             </div>`
               : ''
           }
-          <div class="detail-block" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
-            <h4>O que observar na pista</h4>
-            <p style="font-size:14px;color:#d4d6e0">${qData.motivoDestaque}</p>
-          </div>
+          ${fontesInlineHTML}
         </div>
       </section>
-
-      ${
-        qData.fontesQuesito && qData.fontesQuesito.length
-          ? `
-        <section class="section">
-          <div class="section-head">
-            <h2>Fontes específicas deste quesito</h2>
-          </div>
-          <div class="chips">
-            ${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="chip active">${f.nome} ↗</a>`).join('')}
-          </div>
-        </section>`
-          : ''
-      }
 
       ${
         qData.fotos && qData.fotos.length
@@ -721,7 +707,7 @@
 
       <section class="section">
         <div class="section-head">
-          <h2>Explicação do quesito e Manual do Julgador 2027</h2>
+          <h2>O que observar na pista?</h2>
         </div>
         <div class="panel" style="display:flex;flex-direction:column;gap:16px">
           <div class="detail-block">
@@ -741,18 +727,9 @@
             <p style="font-size:14px;color:#d4d6e0;margin-top:4px"><strong>Grave:</strong> ${qManual.penalizacoes.grave}</p>
           </div>
           <div class="detail-block">
-            <h4>Foco nos ensaios técnicos</h4>
+            <h4>Nos ensaios técnicos</h4>
             <p style="font-size:14px;color:#d4d6e0">${qManual.focoEnsaio}</p>
           </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2>Fontes originais</h2>
-        </div>
-        <div class="chips">
-          ${s.fontes.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="chip">${f.nome} ↗</a>`).join('')}
         </div>
       </section>
     `;

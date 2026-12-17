@@ -449,12 +449,52 @@
       dataDesfile: '05/02/2027 (Sexta)',
       ordem: 2,
       enredo: '3 Obás de Xangô: A Mãe Bahia em Cantos, Cores e Memórias',
-      explicacaoEnredo: 'Homenageia Jorge Amado, Dorival Caymmi e Carybé: os três Obás de Xangô: celebrando a Bahia literária, musical e visual.',
-      sinopseOficial: { divulgada: false },
+      explicacaoEnredo: 'Homenageia Dorival Caymmi, Carybé e Jorge Amado (os três Obás de Xangô do Ilê Axé Opô Afonjá) e as grandes matriarcas do candomblé baiano, conectando Salvador ao Quilombo Urbano do Bixiga.',
+      sinopseOficial: {
+        divulgada: true,
+        fonteNome: 'Mundo Negro / Vai-Vai Oficial',
+        url: 'https://vaivai.com.br',
+        topicos: [
+          'Os 3 Obás de Xangô: Dorival Caymmi (música), Carybé (artes plásticas) e Jorge Amado (literatura), guardiões espirituais no terreiro Ilê Axé Opô Afonjá.',
+          'As Matriarcas do Candomblé: destaque para Mãe Aninha (fundadora do terreiro), Mãe Senhora, Mãe Stella de Oxóssi e Mãe Menininha do Gantois.',
+          'Terreiro Simbólico: paralelo direto entre o Quilombo de Palmares, o Ilê Axé Opô Afonjá e o Quilombo Urbano do Bixiga.',
+        ],
+      },
       resumoIA: 'Enredo clássico e de fácil identificação cultural. Nos ensaios técnicos de 10/01 e 22/01, acompanhar o canto da comunidade do Bixiga e a Pegada de Macaco.',
       site: 'https://vaivai.com.br',
       wiki: 'Vai-Vai',
-      ordemDestaque: ['harmonia', 'bateria', 'enredo', 'samba-enredo', 'mestre-sala-porta-bandeira', 'evolucao', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      ordemDestaque: ['enredo', 'samba-enredo', 'harmonia', 'bateria', 'mestre-sala-porta-bandeira', 'evolucao', 'comissao-de-frente', 'fantasia', 'alegoria'],
+      quesitosDados: {
+        enredo: {
+          status: 'fontes',
+          fontesTexto: 'Assinado por Alexandre Louzada e Victor Santos. Inspirado no documentário homônimo e na ligação com o candomblé, celebra Dorival Caymmi, Carybé e Jorge Amado junto às matriarcas Mãe Aninha, Mãe Senhora, Mãe Stella de Oxóssi e Mãe Menininha do Gantois, conceituando o desfile como um terreiro simbólico que liga a Bahia ao Bixiga.',
+          blocos: [
+            {
+              titulo: 'Divisão dos 4 setores do desfile',
+              itens: [
+                'Setor 1 (Abertura): "São Três Obás de Xangô Sentados Ao Lado Do Trono De Mãe Stella de Oxóssi no Ilê Axé Opô Afonjá". A chegada da energia de Oyó à Barroquinha e a fundação do Opô Afonjá.',
+                'Setor 2: "A Realeza que Vem do Mar". Dedicado a Dorival Caymmi, associando sua obra musical, o balanço do mar e os pescadores a Iemanjá.',
+                'Setor 3: "Caminhos e Movimentos, as Cores". Focado no artista plástico Carybé e seus pincéis de luz que eternizaram os ritos de matriz africana na Bahia.',
+                'Setor 4 (Encerramento): "A Palavra que Eterniza". Consagrado a Jorge Amado, ao sincretismo, ao Pelourinho e à união da memória baiana com o Bixiga.',
+              ],
+            },
+          ],
+          fontesQuesito: [
+            { nome: 'Mundo Negro (Sinopse e Setores)', url: 'https://mundonegro.inf.br/' },
+            { nome: 'Vai-Vai Oficial', url: 'https://vaivai.com.br' },
+            { nome: 'SRzd Carnaval SP', url: 'https://www.srzd.com/carnaval/sao-paulo/' },
+          ],
+        },
+        'samba-enredo': {
+          status: 'fontes',
+          fontesTexto: 'Samba campeão de 2027 composto por Naio Denay, Francis Gabriel, Anderson Neguinho e Danilo Alves.',
+          letra: `Obá kaô, kabecilê!\nMeu pavilhão tem axé, brilha coroa de rei\nQuilombo Saracura, fogo de Xangô\nBelavistano de fé, baianidade nagô\nAlô Bahia de São Salvador! (bis)\n\nAlafiou!... Realezas nas águas do tempo\nO mar de dendê guardou\nResistência pro renascimento\nCéu trovejou, Edun-ará\nSenhoras mãos assentaram neste chão\nO reino de Oyó criou raiz\nDestino traçado no mar que se abriu\nObás coroados, a consagração\nOxe! Justiça é lei\nNa arte, sagrada missão\n\nÔ ora yê yê ô, odoya Yemanjá\nVai o jangadeiro no balanço desse mar\nMorena Marina do arauto cantador\nMestre cancioneiro, alujá do meu tambor (bis)\n\nUm pincel de luz retratando tradições\nCores e paixões, ritos de magia\nEncarnado verbo amado é milagre em poesia\nQuem provou cravo e canela viu que tem sabor\nQuem sobe a ladeira do Pelô\nTem a mais bela vista do lugar pra sambar\n\nO meu Vai-Vai é coração, amor e paz\nReligião, é algo mais, razão do meu viver\n(Eu sou Bixiga até morrer)`,
+          fontesQuesito: [
+            { nome: 'Letras.mus.br (Letra Oficial)', url: 'https://www.letras.mus.br/' },
+            { nome: 'YouTube (Samba Oficial 2027)', url: 'https://www.youtube.com/' },
+          ],
+        },
+      },
     },
     {
       slug: 'academicos-do-tucuruvi',
