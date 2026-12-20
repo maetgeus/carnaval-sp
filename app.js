@@ -120,6 +120,256 @@
     setTimeout(() => input.focus(), 50);
   });
 
+  // ==================== FEEDBACK LOCAL (TESTE / QA) ====================
+  const FEEDBACK_KEY = 'anhembi_feedback_2027_v1';
+  let feedbackList = [];
+  try {
+    feedbackList = JSON.parse(localStorage.getItem(FEEDBACK_KEY) || '[]');
+    if (!Array.isArray(feedbackList)) feedbackList = [];
+  } catch {
+    feedbackList = [];
+  }
+
+  function saveFeedbackList() {
+    try {
+      localStorage.setItem(FEEDBACK_KEY, JSON.stringify(feedbackList));
+    } catch {}
+    updateFeedbackBadge();
+  }
+
+  function updateFeedbackBadge() {
+    const badge = document.getElementById('feedback-badge');
+    if (!badge) return;
+    if (feedbackList.length > 0) {
+      badge.textContent = String(feedbackList.length);
+      badge.style.display = 'grid';
+    } else {
+      badge.style.display = 'none';
+    }
+  }
+
+  function escapeHTML(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function getCurrentPageContext() {
+    const hash = location.hash.replace(/^#/, '') || '/';
+    const [path] = hash.split('?');
+    let pagina = 'Início';
+
+    if (path === '/ensaios') {
+      pagina = 'Ensaios Técnicos';
+    } else if (path === '/desfiles' || path === '/escolas') {
+      const activeNightBtn = document.querySelector('#night-chips .chip.active');
+      pagina = activeNightBtn ? `Desfiles 2027 · ${activeNightBtn.textContent.trim()}` : 'Desfiles 2027';
+    } else if (path === '/manual') {
+      pagina = 'Manual do Julgador 2027';
+    } else if (path.startsWith('/escola/')) {
+      const parts = path.replace('/escola/', '').split('/');
+      const school = SCHOOLS.find((x) => x.slug === parts[0]);
+      const schoolName = school ? school.nome : parts[0];
+      if (parts[1] === 'quesito' && parts[2]) {
+        const q = MANUAL_MAP[parts[2]];
+        pagina = `${schoolName} · Quesito: ${q ? q.nome : parts[2]}`;
+      } else {
+        const activeTab = document.querySelector('#school-tabs .tab-btn.active');
+        const tabLabel = activeTab ? activeTab.textContent.trim() : 'Enredo';
+        const openDetails = document.querySelector('#quesitos-acc details[open]');
+        const qOpen = openDetails?.dataset?.qname;
+        pagina = qOpen ? `${schoolName} · Aba: ${tabLabel} (${qOpen})` : `${schoolName} · Aba: ${tabLabel}`;
+      }
+    }
+
+    return { rota: `#${path}`, pagina };
+  }
+
+  function formatFeedbackReport() {
+    const lines = [
+      `# Feedbacks de Teste — Anhembi 2027 (${feedbackList.length} registros)`,
+      '',
+    ];
+    feedbackList.forEach((item, idx) => {
+      lines.push(`${idx + 1}. **[${item.categoria}] ${item.pagina}** (\`${item.rota}\`) — ${item.dataHora}`);
+      lines.push(`   ${item.texto}`);
+      lines.push('');
+    });
+    return lines.join('\n');
+  }
+
+  function openFeedbackModal() {
+    const ctx = getCurrentPageContext();
+    const categories = ['Link quebrado', 'Análise rasa', 'Dado errado', 'Visual / Layout', 'Sugestão'];
+    let selectedCat = categories[0];
+
+    function renderModalContent(statusMsg) {
+      openModal(
+        '<h3>Feedback desta página</h3>',
+        `
+          <div class="feedback-context">
+            <span class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Página detectada automaticamente</span>
+            <strong>${escapeHTML(ctx.pagina)}</strong>
+            <span class="mono muted" style="font-size:11px">${escapeHTML(ctx.rota)}</span>
+          </div>
+
+          <div class="chips" id="fb-cats">
+            ${categories
+              .map((c) => `<button type="button" class="chip ${c === selectedCat ? 'active' : ''}" data-fbcat="${escapeHTML(c)}">${escapeHTML(c)}</button>`)
+              .join('')}
+          </div>
+
+          <textarea id="fb-text" class="feedback-textarea" placeholder="O que encontrou de errado ou o que melhorar nesta página?"></textarea>
+
+          <div class="feedback-actions">
+            <button type="button" id="fb-save" class="btn btn-accent" style="flex:1">Salvar neste aparelho</button>
+          </div>
+          ${statusMsg ? `<p id="fb-status" style="font-size:12px;color:var(--ok)">${escapeHTML(statusMsg)}</p>` : '<p id="fb-status" style="font-size:12px;color:var(--ok);display:none"></p>'}
+
+          <div style="border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+              <strong style="font-size:13px">Salvos localmente (${feedbackList.length})</strong>
+              ${
+                feedbackList.length
+                  ? `
+                <div class="feedback-actions">
+                  <button type="button" id="fb-copy" class="btn" style="padding:6px 10px;font-size:12px">Copiar tudo</button>
+                  <button type="button" id="fb-export" class="btn" style="padding:6px 10px;font-size:12px">Exportar .json</button>
+                  <button type="button" id="fb-clear" class="btn" style="padding:6px 10px;font-size:12px;color:var(--warn)">Limpar</button>
+                </div>`
+                  : ''
+              }
+            </div>
+            ${
+              feedbackList.length
+                ? `<div style="display:flex;flex-direction:column;gap:8px">
+                    ${feedbackList
+                      .map(
+                        (it) => `
+                      <div class="feedback-item">
+                        <div class="feedback-item-head">
+                          <div style="min-width:0">
+                            <span class="tag tag-accent" style="margin-right:6px">${escapeHTML(it.categoria)}</span>
+                            <strong style="font-size:13px">${escapeHTML(it.pagina)}</strong>
+                            <div class="mono muted" style="font-size:11px;margin-top:2px">${escapeHTML(it.rota)} · ${escapeHTML(it.dataHora)}</div>
+                          </div>
+                          <button type="button" class="feedback-del" data-fbdel="${it.id}" aria-label="Remover feedback" title="Remover">×</button>
+                        </div>
+                        <p style="font-size:13px;color:#e4e6f0;white-space:pre-wrap">${escapeHTML(it.texto)}</p>
+                      </div>`
+                      )
+                      .join('')}
+                  </div>`
+                : '<p class="muted" style="font-size:13px">Nenhum feedback registrado ainda. Os registros ficam salvos neste aparelho para você exportar depois.</p>'
+            }
+          </div>
+        `
+      );
+
+      document.querySelectorAll('#fb-cats button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedCat = btn.dataset.fbcat;
+          document.querySelectorAll('#fb-cats button').forEach((b) => b.classList.toggle('active', b === btn));
+        });
+      });
+
+      const saveBtn = document.getElementById('fb-save');
+      const textEl = document.getElementById('fb-text');
+      saveBtn.addEventListener('click', () => {
+        const texto = textEl.value.trim();
+        if (!texto) {
+          textEl.focus();
+          return;
+        }
+        const now = new Date();
+        const pad = (n) => String(n).padStart(2, '0');
+        const dataHora = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+        feedbackList.unshift({
+          id: `${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+          dataHora,
+          rota: ctx.rota,
+          pagina: ctx.pagina,
+          categoria: selectedCat,
+          texto,
+        });
+        saveFeedbackList();
+        renderModalContent('Feedback salvo localmente!');
+      });
+
+      const copyBtn = document.getElementById('fb-copy');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', async () => {
+          const report = formatFeedbackReport();
+          const st = document.getElementById('fb-status');
+          try {
+            await navigator.clipboard.writeText(report);
+            st.textContent = 'Relatório copiado! Agora é só colar na conversa.';
+            st.style.display = 'block';
+          } catch {
+            const ta = document.createElement('textarea');
+            ta.value = report;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+            st.textContent = 'Relatório copiado! Agora é só colar na conversa.';
+            st.style.display = 'block';
+          }
+        });
+      }
+
+      const exportBtn = document.getElementById('fb-export');
+      if (exportBtn) {
+        exportBtn.addEventListener('click', () => {
+          const payload = {
+            exportadoEm: new Date().toISOString(),
+            total: feedbackList.length,
+            feedbacks: feedbackList,
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `feedback-carnaval-sp-2027-${new Date().toISOString().slice(0, 10)}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      const clearBtn = document.getElementById('fb-clear');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          if (!confirm('Apagar todos os feedbacks salvos neste aparelho?')) return;
+          feedbackList = [];
+          saveFeedbackList();
+          renderModalContent('Lista limpa.');
+        });
+      }
+
+      document.querySelectorAll('[data-fbdel]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          feedbackList = feedbackList.filter((it) => it.id !== btn.dataset.fbdel);
+          saveFeedbackList();
+          renderModalContent('');
+        });
+      });
+
+      setTimeout(() => textEl?.focus(), 50);
+    }
+
+    renderModalContent('');
+  }
+
+  const openFeedbackBtn = document.getElementById('open-feedback');
+  if (openFeedbackBtn) {
+    openFeedbackBtn.addEventListener('click', openFeedbackModal);
+  }
+  updateFeedbackBadge();
+
   // ==================== TRACKING LOCAL ====================
   const STORAGE_KEY = 'anhembi_ia_2027_track';
   let tracking = {};
@@ -139,8 +389,76 @@
   }
 
   function statusTag(status) {
-    if (status === 'fontes') return '<span class="tag tag-ok">Com fontes</span>';
+    if (status === 'analise') return '<span class="tag tag-ok">Com análise</span>';
     return '';
+  }
+
+  function sourceChipMeta(f) {
+    const tipo = f.tipo || (f.url && f.url.includes('youtube.com') ? 'youtube' : f.url && (f.url.includes('instagram.com') || f.url.includes('x.com')) ? 'social' : 'analise');
+    if (tipo === 'youtube') return { icon: '▶', cls: 'source-chip source-chip--youtube' };
+    if (tipo === 'instagram') return { icon: '📷', cls: 'source-chip source-chip--social' };
+    if (tipo === 'x' || tipo === 'social') return { icon: '𝕏', cls: 'source-chip source-chip--social' };
+    if (tipo === 'sinopse') return { icon: '📄', cls: 'source-chip' };
+    if (tipo === 'letra') return { icon: '🎵', cls: 'source-chip' };
+    return { icon: '📰', cls: 'source-chip' };
+  }
+
+  function renderSourceChips(list, label) {
+    if (!list || !list.length) return '';
+    return `
+      <div class="source-list">
+        <span class="muted" style="font-size:12px;font-weight:600;width:100%">${label || 'Fontes diretas'}:</span>
+        ${list
+          .map((f) => {
+            const { icon, cls } = sourceChipMeta(f);
+            return `<a href="${f.url}" target="_blank" rel="noreferrer" class="${cls}"><span>${icon}</span><span>${f.nome}</span><span class="muted">↗</span></a>`;
+          })
+          .join('')}
+      </div>`;
+  }
+
+  function getQuesitoFicha(s, qId) {
+    const f = s.ficha || {};
+    if (qId === 'enredo' || qId === 'alegoria' || qId === 'fantasia') {
+      const val = f.carnavalesco || s.carnavalesco;
+      return val ? { label: 'Carnavalesco(a)', value: val } : null;
+    }
+    if (qId === 'bateria') {
+      if (!f.mestreBateria) return null;
+      const extra = f.rainhaBateria ? ` · Rainha: ${f.rainhaBateria}` : '';
+      return { label: 'Comando da Bateria', value: `${f.mestreBateria}${extra}` };
+    }
+    if (qId === 'samba-enredo') {
+      return f.interprete ? { label: 'Intérprete Oficial 2027', value: f.interprete } : null;
+    }
+    if (qId === 'harmonia') {
+      return f.harmonia ? { label: 'Direção Geral de Harmonia', value: f.harmonia } : null;
+    }
+    if (qId === 'mestre-sala-porta-bandeira') {
+      return f.casal ? { label: '1º Casal MS & PB', value: f.casal } : null;
+    }
+    if (qId === 'comissao-de-frente') {
+      return f.comissaoFrente ? { label: 'Coreógrafo(a)', value: f.comissaoFrente } : null;
+    }
+    if (qId === 'evolucao') {
+      return f.carnaval ? { label: 'Direção Geral de Carnaval', value: f.carnaval } : null;
+    }
+    return null;
+  }
+
+  if (!Object.hasOwn(HTMLDetailsElement.prototype, 'name')) {
+    document.addEventListener(
+      'toggle',
+      (e) => {
+        const d = e.target;
+        if (!(d instanceof HTMLDetailsElement) || !d.open || !d.hasAttribute('name')) return;
+        const name = CSS.escape(d.getAttribute('name'));
+        document.querySelectorAll(`details[name="${name}"]`).forEach((other) => {
+          if (other !== d) other.open = false;
+        });
+      },
+      { capture: true }
+    );
   }
 
   // ==================== SIDE DRAWER ====================
@@ -549,15 +867,11 @@
     hydrateFlags();
 
     const panel = document.getElementById('school-tab-panel');
-    let openQuesitoId = null;
     let sinopseExpanded = false;
 
     function drawTab(tab) {
       if (tab === 'enredo') {
-        const fontesEnredo =
-          enredoData?.fontesQuesito?.length
-            ? `<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${enredoData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
-            : '';
+        const fontesEnredo = renderSourceChips(enredoData?.fontesQuesito, 'Análises e vídeos sobre o enredo');
 
         const sinopseInline = s.sinopseOficial?.divulgada
           ? `
@@ -573,13 +887,18 @@
                     ${s.sinopseOficial.topicos.map((t) => `<li>${t}</li>`).join('')}
                   </ul>
                   <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)">
-                    <a href="${s.sinopseOficial.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">Ler na fonte (${s.sinopseOficial.fonteNome}) ↗</a>
+                    <a href="${s.sinopseOficial.url}" target="_blank" rel="noreferrer" class="source-chip"><span>📄</span><span>Sinopse na fonte (${s.sinopseOficial.fonteNome})</span><span class="muted">↗</span></a>
                   </div>
                 </div>`
                   : ''
               }
             </div>`
-          : `<p class="muted" style="font-size:13px;margin-top:10px">Sinopse oficial não divulgada.</p>`;
+          : `<p class="muted" style="font-size:13px;margin-top:10px">Sinopse oficial ainda não divulgada.</p>`;
+
+        const linksOficiais = [];
+        if (s.ligaUrl) linksOficiais.push({ tipo: 'letra', nome: 'Página Oficial 2027 (Liga-SP)', url: s.ligaUrl });
+        if (s.youtubeClipe) linksOficiais.push({ tipo: 'youtube', nome: 'Clipe Oficial 2027 (YouTube)', url: s.youtubeClipe });
+        if (s.instagram) linksOficiais.push({ tipo: 'instagram', nome: 'Instagram Oficial', url: s.instagram });
 
         panel.innerHTML = `
           <div class="timeline-step">
@@ -603,8 +922,14 @@
               : `
                 <div class="timeline-step">
                   <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700">Setores na pista</div>
-                  <p class="muted" style="font-size:13px;margin-top:4px">Divisão oficial de setores ainda não divulgada nas fontes.</p>
+                  <p class="muted" style="font-size:13px;margin-top:4px">Divisão oficial de setores ainda não divulgada.</p>
                 </div>`
+          }
+
+          ${
+            linksOficiais.length
+              ? `<section class="section">${renderSourceChips(linksOficiais, 'Canais oficiais 2027')}</section>`
+              : ''
           }
 
           <section class="section">
@@ -635,80 +960,86 @@
           });
         }
       } else if (tab === 'samba') {
-        const fontesSamba =
-          sambaData?.fontesQuesito?.length
-            ? `<div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${sambaData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
-            : '';
+        const fontesLetraHTML = renderSourceChips(sambaData?.fontesLetra, 'Onde encontrar a letra e o clipe');
+        const interprete = sambaData?.interprete || s.ficha?.interprete || '';
+        const creditsRows = [];
+        if (sambaData?.compositores) creditsRows.push(`<div><strong>Compositores:</strong> ${sambaData.compositores}</div>`);
+        if (interprete) creditsRows.push(`<div><strong>Intérprete:</strong> ${interprete}</div>`);
+        if (sambaData?.reeditadoNota) creditsRows.push(`<div><strong>Observação:</strong> ${sambaData.reeditadoNota}</div>`);
 
         panel.innerHTML = sambaData?.letra
           ? `
             <div class="panel">
-              <p class="muted" style="font-size:13px;margin-bottom:16px">${sambaData.fontesTexto}</p>
-              <pre style="font-family:inherit;white-space:pre-wrap;font-size:15px;line-height:1.75;color:#f4f4f6">${sambaData.letra}</pre>
-              ${fontesSamba}
+              <pre class="samba-letra">${sambaData.letra}</pre>
+              ${creditsRows.length ? `<div class="samba-credits">${creditsRows.join('')}</div>` : ''}
+              ${fontesLetraHTML}
             </div>`
           : `<div class="panel"><p class="muted">Letra oficial do samba-enredo 2027 ainda não adicionada para esta escola.</p></div>`;
       } else {
-        // Aba Quesitos: Acordeão exclusivo (abre um, fecha o anterior)
+        // Aba Quesitos: Acordeão nativo exclusivo (<details name="quesitos-escola">)
         panel.innerHTML = `
           <div class="list" id="quesitos-acc">
             ${s.ordemDestaque
               .map((qId, idx) => {
                 const qManual = MANUAL_MAP[qId];
                 const qData = s.quesitos[qId];
-                const isOpen = openQuesitoId === qId;
-                const fontesInline =
-                  qData.fontesQuesito && qData.fontesQuesito.length
-                    ? `<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}</div>`
-                    : '';
+                const fichaInfo = getQuesitoFicha(s, qId);
+                const fontesInline = renderSourceChips(qData.fontesQuesito, 'Análises e vídeos');
 
                 return `
-                <div class="accordion-item">
-                  <button type="button" class="accordion-trigger" data-qacc="${qId}">
+                <details class="accordion-item" name="quesitos-escola" data-qname="${qManual.nome}">
+                  <summary class="accordion-trigger">
                     <div class="list-row-left">
                       <span class="q-pos mono ${idx < 3 ? 'q-pos-top' : ''}">${idx + 1}º</span>
                       <span>${qManual.nome}</span>
                     </div>
                     <div style="display:flex;align-items:center;gap:8px">
                       ${statusTag(qData.status)}
-                      <span class="muted">${isOpen ? '−' : '+'}</span>
+                      <span class="accordion-chevron" aria-hidden="true">+</span>
                     </div>
-                  </button>
-                  ${
-                    isOpen
-                      ? `
-                    <div class="accordion-body">
-                      <div class="panel" style="display:flex;flex-direction:column;gap:14px">
-                        <div class="detail-block">
-                          <h4>Sobre ${qManual.nome} na ${s.nome}</h4>
-                          <p style="color:#e4e6f0">${qData.fontesTexto}</p>
-                          ${fontesInline}
-                        </div>
-                        <div class="detail-block" style="padding-top:12px;border-top:1px solid var(--line)">
-                          <h4>O que observar na pista?</h4>
-                          <p>${qManual.resumo}</p>
-                          <ul style="margin-top:8px">
-                            ${qManual.criterios.map((c) => `<li>${c}</li>`).join('')}
-                          </ul>
-                          <p style="margin-top:10px"><strong>Penalizações:</strong> Leve (${qManual.penalizacoes.leve}) · Média (${qManual.penalizacoes.media}) · Grave (${qManual.penalizacoes.grave})</p>
-                        </div>
+                  </summary>
+                  <div class="accordion-body">
+                    <div class="panel" style="display:flex;flex-direction:column;gap:14px">
+                      ${
+                        fichaInfo
+                          ? `<div class="ficha-pill"><strong>${fichaInfo.label}</strong>${fichaInfo.value}</div>`
+                          : ''
+                      }
+                      <div class="detail-block">
+                        <h4>Análise · ${qManual.nome} na ${s.nome}</h4>
+                        <p style="color:${qData.status === 'analise' ? '#e4e6f0' : 'var(--muted)'}">${qData.fontesTexto}</p>
+                        ${
+                          qData.blocos && qData.blocos.length
+                            ? qData.blocos
+                                .map(
+                                  (b) => `
+                              <div style="margin-top:12px">
+                                <h4>${b.titulo}</h4>
+                                <ul style="font-size:13px;color:#d4d6e0;margin-top:6px">
+                                  ${b.itens.map((it) => `<li>${it}</li>`).join('')}
+                                </ul>
+                              </div>`
+                                )
+                                .join('')
+                            : ''
+                        }
+                        ${fontesInline}
                       </div>
-                    </div>`
-                      : ''
-                  }
-                </div>`;
+                      <div class="detail-block" style="padding-top:12px;border-top:1px solid var(--line)">
+                        <h4>O que observar na pista?</h4>
+                        <p>${qManual.resumo}</p>
+                        <ul style="margin-top:8px">
+                          ${qManual.criterios.map((c) => `<li>${c}</li>`).join('')}
+                        </ul>
+                        <p style="margin-top:10px"><strong>Penalizações:</strong> Leve (${qManual.penalizacoes.leve}) · Média (${qManual.penalizacoes.media}) · Grave (${qManual.penalizacoes.grave})</p>
+                      </div>
+                    </div>
+                  </div>
+                </details>`;
               })
               .join('')}
           </div>
         `;
-
-        document.querySelectorAll('[data-qacc]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const clicked = btn.dataset.qacc;
-            openQuesitoId = openQuesitoId === clicked ? null : clicked;
-            drawTab('quesitos');
-          });
-        });
       }
     }
 
@@ -733,15 +1064,8 @@
     }
 
     const qData = s.quesitos[qId];
-
-    const fontesInlineHTML =
-      qData.fontesQuesito && qData.fontesQuesito.length
-        ? `
-          <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-            <span class="muted" style="font-size:12px;font-weight:600">Fontes:</span>
-            ${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer" class="link-subtle" style="font-size:12px">${f.nome} ↗</a>`).join('<span class="muted">·</span>')}
-          </div>`
-        : '';
+    const fichaInfo = getQuesitoFicha(s, qId);
+    const fontesInlineHTML = renderSourceChips(qData.fontesQuesito, 'Análises e vídeos');
 
     appEl.innerHTML = `
       <a href="#/escola/${s.slug}" class="muted" style="font-size:13px">‹ ${s.nome}</a>
@@ -756,8 +1080,13 @@
 
       <section class="section">
         <div class="panel">
+          ${
+            fichaInfo
+              ? `<div class="ficha-pill" style="margin-bottom:14px"><strong>${fichaInfo.label}</strong>${fichaInfo.value}</div>`
+              : ''
+          }
           <div class="detail-block">
-            <h4>O que as fontes dizem sobre ${qManual.nome} na ${s.nome}</h4>
+            <h4>Análise · ${qManual.nome} na ${s.nome}</h4>
             <p style="font-size:15px;color:#e4e6f0">${qData.fontesTexto}</p>
           </div>
           ${
@@ -780,7 +1109,12 @@
               ? `
             <div class="detail-block" style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
               <h4>Letra oficial do samba-enredo 2027</h4>
-              <pre style="font-family:inherit;white-space:pre-wrap;font-size:14px;line-height:1.65;color:#e4e6f0;margin-top:8px">${qData.letra}</pre>
+              <pre class="samba-letra" style="margin-top:8px">${qData.letra}</pre>
+              ${
+                qData.compositores
+                  ? `<div class="samba-credits"><div><strong>Compositores:</strong> ${qData.compositores}</div></div>`
+                  : ''
+              }
             </div>`
               : ''
           }
