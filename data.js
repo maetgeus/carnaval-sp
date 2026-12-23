@@ -4707,8 +4707,13 @@ window.CARNAVAL_DATA = (function () {
             "url": "https://www.youtube.com/watch?v=TZgbLTFx8Q4"
           }
         ],
-        "fontesTexto": "Obra consagrada de 2005 assinada por Paulo Magia, Vitor Santos, Makumba, Paulinho Chiclete e Toninho 44, o samba volta ao Anhembi na voz de Clayton Reis com altíssimo poder de comunicação popular — impulsionado pelo refrão 'A banda vai tocar, ô, ô, ô, ô / Hoje tem alegria? Sim senhor!'. Para o audiovisual da Liga-SP, a escola adotou ensaios setorizados (bateria, time de canto e coral separadamente antes da junção) buscando adequar a interpretação clássica aos critérios atuais de julgamento.",
+        "fontesTexto": "Obra consagrada de 2005 assinada por Paulo Magia, Vitor Santos, Makumba, Paulinho Chiclete e Toninho 44, o samba volta ao Anhembi na voz de Clayton Reis com altíssimo poder de comunicação popular — impulsionado pelo refrão 'A banda vai tocar, ô, ô, ô, ô / Hoje tem alegria? Sim senhor!'. Para o audiovisual da Liga-SP, a escola adotou ensaios setorizados (bateria, time de canto e coral separadamente antes da junção) buscando adequar a interpretação clássica aos critérios atuais de julgamento. No 1º ensaio técnico no Anhembi (19/12/2026), a cobertura do Carnavalesco destacou o alto astral, o bom contingente e o canto forte da comunidade, elogiando o conjunto musical de Mestre Marcel Bonfim e Clayton Reis e o 1º casal Kadu Andrade e Camila Moreira.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (1º Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/vila-maria-leva-alto-astral-ao-anhembi-e-tem-comunidade-como-destaque-no-primeiro-ensaio/"
+          },
           {
             "tipo": "analise",
             "nome": "Carnavalesco (Preparação musical e gravação do audiovisual 2027)",
@@ -5198,8 +5203,13 @@ window.CARNAVAL_DATA = (function () {
       },
       "bateria": {
         "status": "analise",
-        "fontesTexto": "Mestre Keel Silva imprimiu a identidade contemporânea da 'Pulsação Nota 1000' sobre a métrica clássica de 2003: o andamento foi calibrado em 144 BPM — apontado como trunfo confortável tanto para a gravação quanto para o canto e a evolução na passarela. Duas bossas entraram no audiovisual, três já estão prontas para o Anhembi e uma quarta está em desenvolvimento. No minidesfile na Fábrica do Samba, a bateria empurrou o samba com vigor constante e seguiu em ajustes no 1º ensaio técnico no Anhembi (19/12/2026).",
+        "fontesTexto": "Mestre Keel Silva imprimiu a identidade contemporânea da 'Pulsação Nota 1000' sobre a métrica clássica de 2003: o andamento foi calibrado em 144 BPM — apontado como trunfo confortável tanto para a gravação quanto para o canto e a evolução na passarela. Duas bossas entraram no audiovisual, três já estão prontas para o Anhembi e uma quarta está em desenvolvimento. No 1º ensaio técnico no Anhembi (19/12/2026), o Carnavalesco destacou a força do canto da comunidade, o trabalho da bateria, o 1º casal (Igor Sena e Janny Moreno) e a comissão de frente de Pedro Vinícius, apontando apenas pequenos ajustes de posicionamento e alinhamento.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (1º Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/canto-da-comunidade-e-o-casal-se-destacam-no-primeiro-ensaio-tecnico-da-x-9-paulistana/"
+          },
           {
             "tipo": "analise",
             "nome": "Carnavalesco (Mestre Keel revela BPM de 144 e plano de 3 a 4 bossas)",
@@ -5810,8 +5820,13 @@ window.CARNAVAL_DATA = (function () {
             "url": "https://www.youtube.com/watch?v=uN5Q_0V53Bo"
           }
         ],
-        "fontesTexto": "Obra da parceria enxuta e histórica da escola (Tonn Queiroz, Renato Machado, Fabiano Sorriso e Santaninha — que chegou ao seu 12º samba na Águia), construída dentro da linha melódica identitária da Nenê. Na análise do Sambarío (Patrick Anderson, nota 9,8), o samba é considerado funcional para sustentar o canto da comunidade, mas com melodia algo reta e previsível diante da grandeza do tema; o salto qualitativo aparece na segunda parte ('O meu respeito é gigante, mas não seria o bastante... Pra exaltar seu valor'), com variação melódica mais rica, e sobretudo na interpretação belíssima de Rene Sobral, que eleva a gravação. A safra também foi avaliada na Tier List do Resenha SASP.",
+        "fontesTexto": "Obra da parceria enxuta e histórica da escola (Tonn Queiroz, Renato Machado, Fabiano Sorriso e Santaninha — que chegou ao seu 12º samba na Águia), construída dentro da linha melódica identitária da Nenê. Na análise do Sambarío (Patrick Anderson, nota 9,8), o samba é considerado funcional para sustentar o canto da comunidade, mas com melodia algo reta e previsível diante da grandeza do tema; o salto qualitativo aparece na segunda parte ('O meu respeito é gigante, mas não seria o bastante... Pra exaltar seu valor'), com variação melódica mais rica, e sobretudo na interpretação belíssima de Rene Sobral, que eleva a gravação. No ensaio técnico no Anhembi (19/12/2026, único treino técnico da escola no Acesso 2), o Carnavalesco apontou justamente o rendimento do samba-enredo na voz de Renê Sobral com a Bateria de Bambas como o grande destaque da passagem.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/rendimento-do-samba-enredo-e-destaque-no-ensaio-tecnico-da-nene-de-vila-matilde/"
+          },
           {
             "tipo": "analise",
             "nome": "Sambarío (Análise de Patrick Anderson — Nota 9,8)",
@@ -6039,8 +6054,13 @@ window.CARNAVAL_DATA = (function () {
       },
       "harmonia": {
         "status": "analise",
-        "fontesTexto": "Na avaliação do Minidesfile pelo portal Carnavalesco (05/12), a Unidos do Peruche apresentou uma grande quantidade de componentes para o padrão do Acesso 2 e exibiu força consistente de canto da comunidade, com destaque especial para a penúltima ala, que desfilou com adereços e alto volume vocal. A soma da potência de Bico Doce no carro de som com a memória afetiva do samba de 1988 credenciou a escola como forte candidata ao retorno ao Acesso 1.",
+        "fontesTexto": "Na avaliação do Minidesfile pelo portal Carnavalesco (05/12), a Unidos do Peruche apresentou uma grande quantidade de componentes para o padrão do Acesso 2 e exibiu força consistente de canto da comunidade, com destaque especial para a penúltima ala, que desfilou com adereços e alto volume vocal. No ensaio técnico no Anhembi (19/12/2026), a escola confirmou a boa impressão com uma passagem organizada, forte identidade visual nas alas e comissão de frente marcada por elementos teatrais e simbólicos.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/peruche-entrega-ensaio-tecnico-organizado-e-de-forte-identidade-visual/"
+          },
           {
             "tipo": "analise",
             "nome": "Carnavalesco (Análise dos Minidesfiles do Acesso 2)",
