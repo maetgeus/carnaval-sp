@@ -1,0 +1,20 @@
+{
+  "name": "Anhembi 2027 | Guia Liga-SP",
+  "short_name": "Anhembi 27",
+  "description": "Guia de acompanhamento do Carnaval 2027 de São Paulo (Liga-SP): Grupo Especial, Acesso I e II.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0d11",
+  "theme_color": "#0c0d11",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -15,6 +15,13 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <meta name="theme-color" content="#0c0d11" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Anhembi 27" />
   </head>
   <body>
     <header class="topbar">
@@ -62,6 +69,9 @@
           <a href="#/desfiles" data-route="desfiles">Ordem dos Desfiles</a>
           <a href="#/manual" data-route="manual">Manual do Julgador 2027</a>
         </nav>
+        <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--line)">
+          <button id="install-pwa-btn" class="btn btn-accent" type="button" style="width:100%">Instalar aplicativo</button>
+        </div>
       </aside>
     </div>
 
