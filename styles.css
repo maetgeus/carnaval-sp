@@ -1046,6 +1046,108 @@ details.accordion-item[open] > summary .accordion-chevron {
   padding-bottom: 0;
 }
 
+/* Quesito Accordion: Modo Direto + Manual com contraste */
+.q-direct {
+  padding: 4px 2px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.q-src-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 12px;
+}
+
+.q-src-inline a {
+  color: var(--accent);
+  opacity: 0.92;
+}
+
+.q-src-inline a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.q-manual-details {
+  margin-top: 2px;
+}
+
+.q-manual-details summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #cbd5e1;
+  list-style: none;
+  padding: 6px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.q-manual-details summary:hover {
+  color: var(--accent);
+}
+
+.q-manual-box {
+  margin-top: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.q-manual-box .q-manual-resumo {
+  font-size: 14px;
+  color: #f4f4f6;
+  line-height: 1.55;
+}
+
+.q-manual-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.q-manual-list li {
+  font-size: 13px;
+  color: #e2e8f0;
+  padding-left: 14px;
+  position: relative;
+}
+
+.q-manual-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.q-pen-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  color: #e2e8f0;
+}
+
+.q-pen-leve { color: #fde047; font-weight: 700; }
+.q-pen-media { color: #fb923c; font-weight: 700; }
+.q-pen-grave { color: #fb7185; font-weight: 700; }
+
 /* Rehearsal watched state */
 .watched-row {
   background: rgba(52, 211, 153, 0.06);

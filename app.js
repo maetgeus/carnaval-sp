@@ -976,7 +976,7 @@
             </div>`
           : `<div class="panel"><p class="muted">Letra oficial do samba-enredo 2027 ainda não adicionada para esta escola.</p></div>`;
       } else {
-        // Aba Quesitos: Acordeão nativo exclusivo (<details name="quesitos-escola">)
+        // Aba Quesitos: Acordeão exclusivo no Modo Direto
         panel.innerHTML = `
           <div class="list" id="quesitos-acc">
             ${s.ordemDestaque
@@ -984,7 +984,10 @@
                 const qManual = MANUAL_MAP[qId];
                 const qData = s.quesitos[qId];
                 const fichaInfo = getQuesitoFicha(s, qId);
-                const fontesInline = renderSourceChips(qData.fontesQuesito, 'Análises e vídeos');
+                const fontesInline =
+                  qData.fontesQuesito && qData.fontesQuesito.length
+                    ? `<div class="q-src-inline">${qData.fontesQuesito.map((f) => `<a href="${f.url}" target="_blank" rel="noreferrer">${f.tipo === 'youtube' ? '▶ ' : ''}${f.nome} ↗</a>`).join('')}</div>`
+                    : '';
 
                 return `
                 <details class="accordion-item" name="quesitos-escola" data-qname="${qManual.nome}">
@@ -999,40 +1002,41 @@
                     </div>
                   </summary>
                   <div class="accordion-body">
-                    <div class="panel" style="display:flex;flex-direction:column;gap:14px">
+                    <div class="q-direct">
                       ${
                         fichaInfo
-                          ? `<div class="ficha-pill"><strong>${fichaInfo.label}</strong>${fichaInfo.value}</div>`
+                          ? `<div style="font-size:12px;color:var(--muted)"><strong style="color:#f4f4f6">${fichaInfo.label}:</strong> ${fichaInfo.value}</div>`
                           : ''
                       }
-                      <div class="detail-block">
-                        <h4>Análise · ${qManual.nome} na ${s.nome}</h4>
-                        <p style="color:${qData.status === 'analise' ? '#e4e6f0' : 'var(--muted)'}">${qData.fontesTexto}</p>
-                        ${
-                          qData.blocos && qData.blocos.length
-                            ? qData.blocos
-                                .map(
-                                  (b) => `
-                              <div style="margin-top:12px">
-                                <h4>${b.titulo}</h4>
-                                <ul style="font-size:13px;color:#d4d6e0;margin-top:6px">
-                                  ${b.itens.map((it) => `<li>${it}</li>`).join('')}
-                                </ul>
-                              </div>`
-                                )
-                                .join('')
-                            : ''
-                        }
-                        ${fontesInline}
-                      </div>
-                      <div class="detail-block" style="padding-top:12px;border-top:1px solid var(--line)">
-                        <h4>O que observar na pista?</h4>
-                        <p>${qManual.resumo}</p>
-                        <ul style="margin-top:8px">
-                          ${qManual.criterios.map((c) => `<li>${c}</li>`).join('')}
-                        </ul>
-                        <p style="margin-top:10px"><strong>Penalizações:</strong> Leve (${qManual.penalizacoes.leve}) · Média (${qManual.penalizacoes.media}) · Grave (${qManual.penalizacoes.grave})</p>
-                      </div>
+                      <p style="font-size:14px;line-height:1.65;color:${qData.status === 'analise' ? '#f1f5f9' : 'var(--muted)'};max-width:74ch">${qData.fontesTexto}</p>
+                      ${
+                        qData.blocos && qData.blocos.length
+                          ? qData.blocos
+                              .map(
+                                (b) => `
+                            <div style="margin-top:4px">
+                              <div class="muted" style="font-size:11px;text-transform:uppercase;font-weight:700;margin-bottom:6px">${b.titulo}</div>
+                              <ul class="q-manual-list">${b.itens.map((it) => `<li>${it}</li>`).join('')}</ul>
+                            </div>`
+                              )
+                              .join('')
+                          : ''
+                      }
+                      ${fontesInline}
+                      <details class="q-manual-details">
+                        <summary>O que observar na pista? ▾</summary>
+                        <div class="q-manual-box">
+                          <p class="q-manual-resumo">${qManual.resumo}</p>
+                          <ul class="q-manual-list">
+                            ${qManual.criterios.map((c) => `<li>${c}</li>`).join('')}
+                          </ul>
+                          <div class="q-pen-grid">
+                            <div><span class="q-pen-leve">Leve:</span> ${qManual.penalizacoes.leve}</div>
+                            <div><span class="q-pen-media">Média:</span> ${qManual.penalizacoes.media}</div>
+                            <div><span class="q-pen-grave">Grave:</span> ${qManual.penalizacoes.grave}</div>
+                          </div>
+                        </div>
+                      </details>
                     </div>
                   </div>
                 </details>`;
