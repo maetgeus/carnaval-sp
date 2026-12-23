@@ -1,5 +1,5 @@
 window.CARNAVAL_DATA = (function () {
-  const UPDATED_AT = '20/12/2026 11:45';
+  const UPDATED_AT = '23/12/2026 14:15';
 
   const GROUPS = {
   "especial": {
@@ -7578,10 +7578,10 @@ window.CARNAVAL_DATA = (function () {
   const NEWS = [
   {
     "id": "n1",
-    "data": "19/12/2026",
+    "data": "23/12/2026",
     "fonte": "Distrito Anhembi",
-    "titulo": "Ensaios técnicos 2027 começam neste sábado (19/12) no Anhembi",
-    "resumo": "Sete escolas abrem a temporada gratuita na passarela a partir das 18h25.",
+    "titulo": "Após estreia em 19/12, ensaios técnicos retomam em 8 de janeiro no Anhembi",
+    "resumo": "Sete escolas abriram a temporada; programação volta em 08/01 com Imperatriz da Paulicéia, Mancha Verde e Primeira da Cidade Líder.",
     "url": "https://distritoanhembi.com.br/events/ensaio-tecnico-carnaval-2027/",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/40/Samb%C3%B3dromo_do_Anhembi_%C2%B9%C2%B2.jpg"
   },
