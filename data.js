@@ -6476,8 +6476,13 @@ window.CARNAVAL_DATA = (function () {
       },
       "bateria": {
         "status": "analise",
-        "fontesTexto": "Sob regência de Mestre Nenequino (Andrew Vinicius), a bateria trabalha em sintonia estreita com o arranjo elogiado das cordas (Regis 7 Cordas) e a cadência afro exigida pela narrativa do Reino do Kongo, já testada em pista no Minidesfile da Fábrica do Samba.",
+        "fontesTexto": "Sob regência de Mestre Nenequino (Andrew Vinicius), a bateria trabalha em sintonia estreita com o arranjo elogiado das cordas (Regis 7 Cordas) e a cadência afro exigida pela narrativa do Reino do Kongo, já testada em pista no Minidesfile da Fábrica do Samba. No 1º ensaio técnico no Anhembi (19/12/2026), o Carnavalesco destacou a segurança da bateria com boas bossas ditando ritmo consistente, além da alta sincronia do 1º casal de mestre-sala e porta-bandeira e da comissão de frente de Roney Oliveira (formada por bailarinos homens com forte leitura espacial).",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (1º Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/bateria-e-primeiro-casal-sao-destaque-do-primeiro-ensaio-tecnico-da-unidos-de-sao-de-lucas/"
+          },
           {
             "tipo": "youtube",
             "nome": "Canal do Carnaval (Minidesfile no Lançamento dos Sambas 2027)",
@@ -7145,8 +7150,13 @@ window.CARNAVAL_DATA = (function () {
       },
       "bateria": {
         "status": "analise",
-        "fontesTexto": "Comandada por Mestra Bia Almeida, a bateria foi destaque positivo na avaliação do Minidesfile pelo Carnavalesco, mantendo andamento firme e dando sustentação rítmica para o samba crescer na pista mesmo com contingente enxuto — ponto crucial para equacionar a transição de andamento entre a 1ª e a 2ª parte observada na gravação.",
+        "fontesTexto": "Comandada por Mestra Bia Almeida, a bateria foi destaque positivo na avaliação do Minidesfile pelo Carnavalesco, mantendo andamento firme e dando sustentação rítmica para o samba crescer na pista mesmo com contingente enxuto. Na abertura dos ensaios técnicos no Anhembi (19/12/2026, às 18h25), a escola confirmou a força da bateria de Mestra Biatriz Almeida, a segurança do 1º casal e o bom rendimento vocal da dupla de intérpretes Elci Souza e Jorginho Soares.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (1º Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/santa-barbara-tem-bateria-forte-e-casal-seguro-no-ensaio-tecnico-no-anhembi/"
+          },
           {
             "tipo": "analise",
             "nome": "Carnavalesco (Análise dos Minidesfiles do Acesso 2)",
@@ -7308,8 +7318,13 @@ window.CARNAVAL_DATA = (function () {
       },
       "comissao-de-frente": {
         "status": "analise",
-        "fontesTexto": "Comandada por Hugo Alves, foi um dos segmentos expressamente elogiados pelo portal Carnavalesco na análise do Minidesfile (05/12) pela execução técnica e animação alinhada ao enredo festivo.",
+        "fontesTexto": "Comandada por Hugo Alves, foi um dos segmentos expressamente elogiados pelo portal Carnavalesco na análise do Minidesfile (05/12) e novamente no ensaio técnico no Anhembi (19/12/2026), onde encerrou a noite como grande destaque: parcialmente fantasiada e maquiada, apresentou teatro corporal com metáforas visuais de crescimento de uma árvore (semeadura e braços em forma de galhos), acompanhada pela versatilidade da Bateria Fantástica e pela arrancada de Buiu MT.",
         "fontesQuesito": [
+          {
+            "tipo": "analise",
+            "nome": "Carnavalesco (Ensaio Técnico no Anhembi — 19/12/2026)",
+            "url": "https://carnavalesco.com.br/bateria-e-comissao-de-frente-da-brinco-da-marquesa-se-sobressaem-no-ensaio-tecnico/"
+          },
           {
             "tipo": "analise",
             "nome": "Carnavalesco (Análise dos Minidesfiles do Acesso 2)",
